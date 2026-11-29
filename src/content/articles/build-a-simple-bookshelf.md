@@ -43,4 +43,4 @@ A basic bookshelf is a great step up from smaller projects — it introduces dad
 
 ## Taking It Further
 
-Once you're comfortable with this basic build, adding adjustable shelf pins, face frames, or trim details is a natural next step. A structured woodworking plans library can provide exact measurements and joinery diagrams for more advanced bookshelf and cabinet variations.
+Once you're comfortable with this basic build, adding adjustable shelf pins, face frames, or trim details is a natural next step. For a quick weekend project from the offcuts, a pair of [wooden bookends made from 2x4 scraps](../2x4-scrap-bookends/) keeps the books upright on the new shelves. A structured woodworking plans library can provide exact measurements and joinery diagrams for more advanced bookshelf and cabinet variations.
