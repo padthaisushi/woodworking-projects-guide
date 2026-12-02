@@ -1,8 +1,8 @@
 ---
-title: "Best Wood for Beginners: A Simple Guide"
-description: "Which wood species are easiest to work with as a beginner, and how to choose the right one for your project."
+title: "Best Wood for Beginners: Pine vs Poplar vs Cedar vs Basswood"
+description: "Which soft, affordable woods to start with, which to save for later (oak, maple), and how to choose for indoor, outdoor, painted, or stained projects."
 publishDate: 2026-08-10
-keywords: ["best wood for beginners", "easiest wood to work with", "beginner woodworking wood types"]
+keywords: ["best wood for beginners", "easiest wood to work with", "beginner woodworking wood types", "pine vs poplar for beginners"]
 offerKey: "primary"
 category: "Tools & Materials"
 faqs:

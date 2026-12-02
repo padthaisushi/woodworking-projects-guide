@@ -1,8 +1,8 @@
 ---
-title: "How to Build a Birdhouse From Scratch"
-description: "A simple, beginner-friendly birdhouse building guide covering dimensions, ventilation, and assembly."
+title: "How to Build a Birdhouse: Entrance Hole Size, Drainage, and Ventilation"
+description: "Beginner birdhouse steps: entrance hole and floor size, drainage and vent holes, a removable roof for cleaning, and why to skip the perch and interior paint."
 publishDate: 2026-08-07
-keywords: ["how to build a birdhouse", "DIY birdhouse plans", "beginner birdhouse woodworking project"]
+keywords: ["how to build a birdhouse", "DIY birdhouse plans", "beginner birdhouse woodworking project", "birdhouse entrance hole size drainage ventilation"]
 offerKey: "primary"
 category: "Beginner Projects"
 faqs:

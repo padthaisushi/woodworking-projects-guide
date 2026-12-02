@@ -1,8 +1,8 @@
 ---
-title: "How to Build a Basic Outdoor Table"
-description: "A step-by-step guide to building a simple, sturdy outdoor table using weather-resistant wood and basic joinery."
+title: "How to Build a Simple Outdoor Table: Wood, Screws, and Board Gaps"
+description: "Leg-and-apron steps for a sturdy patio table — which rot-resistant wood and exterior screws to use, how wide to gap the top boards, and how often to refinish."
 publishDate: 2026-08-19
-keywords: ["how to build an outdoor table", "DIY outdoor wood table plans", "simple patio table woodworking project"]
+keywords: ["how to build an outdoor table", "DIY outdoor wood table plans", "simple patio table woodworking project", "outdoor table board gap spacing"]
 offerKey: "primary"
 category: "Furniture & Storage"
 faqs:

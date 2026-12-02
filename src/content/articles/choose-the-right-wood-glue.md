@@ -1,8 +1,8 @@
 ---
-title: "How to Choose the Right Wood Glue for Your Project"
-description: "A practical guide to choosing between PVA, polyurethane, and epoxy wood glues based on your project's needs."
+title: "PVA vs Polyurethane vs Epoxy: Which Wood Glue Should You Use?"
+description: "When to use PVA, polyurethane, epoxy, or CA glue — indoor vs outdoor, gap-filling joints, clamping, and cure time, plus the mistakes that make glue joints fail."
 publishDate: 2026-08-12
-keywords: ["best wood glue for beginners", "how to choose wood glue", "wood glue types explained"]
+keywords: ["best wood glue for beginners", "how to choose wood glue", "wood glue types explained", "PVA vs polyurethane vs epoxy wood glue"]
 offerKey: "primary"
 category: "Tools & Materials"
 faqs:

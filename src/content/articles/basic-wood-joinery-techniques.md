@@ -1,8 +1,8 @@
 ---
-title: "Basic Wood Joinery Techniques Every Beginner Should Know"
-description: "An introduction to the most useful beginner-friendly wood joinery techniques and when to use each one."
+title: "5 Basic Wood Joints for Beginners (Butt, Rabbet, Dado, Pocket Hole, Miter)"
+description: "What each beginner wood joint is, when to use it for shelves, boxes, cabinets, or frames, and the mistakes that make joints loose or weak."
 publishDate: 2026-08-14
-keywords: ["basic wood joinery techniques", "beginner wood joints", "types of wood joints explained"]
+keywords: ["basic wood joinery techniques", "beginner wood joints", "types of wood joints explained", "butt rabbet dado pocket hole miter joints"]
 offerKey: "primary"
 category: "Techniques & Skills"
 faqs:
