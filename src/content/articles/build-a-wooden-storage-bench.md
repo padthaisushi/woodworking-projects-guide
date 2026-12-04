@@ -1,8 +1,8 @@
 ---
-title: "How to Build a Wooden Storage Bench"
-description: "A step-by-step guide to building a simple wooden storage bench with a hinged lid, combining seating and storage."
+title: "How to Build a Wooden Storage Bench With a Hinged Lid and Lid Support"
+description: "Build a wooden storage bench with a hinged lid: reinforced corners, a center support, piano vs butt hinges, and a lid support so it won't slam on hands."
 publishDate: 2026-08-18
-keywords: ["how to build a storage bench", "DIY wooden storage bench plans", "wood storage bench with lid"]
+keywords: ["how to build a storage bench", "DIY wooden storage bench plans", "wood storage bench with lid", "storage bench hinged lid support"]
 offerKey: "primary"
 category: "Furniture & Storage"
 faqs:

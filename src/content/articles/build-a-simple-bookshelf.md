@@ -1,8 +1,8 @@
 ---
-title: "How to Build a Simple Bookshelf"
-description: "A step-by-step guide to building a simple, sturdy bookshelf using basic joinery and readily available lumber."
+title: "How to Build a Simple Bookshelf: Dados vs Pocket Holes and Preventing Sag"
+description: "Build a sturdy beginner bookshelf: matching shelf marks, dado or pocket-hole joints, a plywood back to stop racking, and how to keep shelves from sagging."
 publishDate: 2026-08-17
-keywords: ["how to build a simple bookshelf", "DIY bookshelf plans", "beginner bookshelf woodworking project"]
+keywords: ["how to build a simple bookshelf", "DIY bookshelf plans", "beginner bookshelf woodworking project", "dado vs pocket hole bookshelf"]
 offerKey: "primary"
 category: "Furniture & Storage"
 faqs:

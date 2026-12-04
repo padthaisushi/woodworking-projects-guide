@@ -1,8 +1,8 @@
 ---
-title: "Woodworking Safety Tips Every Beginner Must Know"
-description: "Essential woodworking safety practices for beginners, covering tool use, protective equipment, and common hazards."
+title: "Woodworking Safety for Beginners: PPE, Kickback, Dust, and Oily Rags"
+description: "Beginner woodworking safety: eye, hearing and dust protection, why gloves and spinning blades don't mix, how to avoid kickback, and oily rag fires."
 publishDate: 2026-08-21
-keywords: ["woodworking safety tips for beginners", "woodworking shop safety rules", "power tool safety woodworking"]
+keywords: ["woodworking safety tips for beginners", "woodworking shop safety rules", "power tool safety woodworking", "woodworking safety gear checklist"]
 offerKey: "primary"
 category: "General Guides"
 faqs:

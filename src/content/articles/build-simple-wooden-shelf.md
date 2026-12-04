@@ -1,8 +1,8 @@
 ---
-title: "How to Build a Simple Wooden Shelf (Beginner Guide)"
-description: "A beginner-friendly, step-by-step guide to building a simple wooden shelf with basic tools and materials."
+title: "How to Build a Simple Wall Shelf From a 1x10 Board (Brackets or Ledger)"
+description: "A beginner wall shelf from one 1x10 or 1x12 board: cut, sand 120 to 220 grit, level the brackets or ledger, and screw into studs so it holds books."
 publishDate: 2026-08-05
-keywords: ["how to build a simple wooden shelf", "beginner shelf woodworking project", "DIY wooden shelf"]
+keywords: ["how to build a simple wooden shelf", "beginner shelf woodworking project", "DIY wooden shelf", "1x10 wall shelf with brackets"]
 offerKey: "primary"
 category: "Beginner Projects"
 faqs:
@@ -43,4 +43,4 @@ A simple wooden shelf is one of the best first projects in woodworking — it te
 
 ## Why This Project Is a Great Starting Point
 
-Building a simple shelf teaches the core skills — accurate measuring, clean cuts, sanding, and finishing — that carry over into nearly every other woodworking project. If you want a structured, plan-based path from simple shelves to more advanced furniture builds, a full woodworking plans library can give you a clear next-step progression.
+Building a simple shelf teaches the core skills — accurate measuring, clean cuts, sanding, and finishing — that carry over into nearly every other woodworking project. If you want to sharpen those skills first, see [how to measure and mark wood accurately](../how-to-measure-and-mark-wood/) and [how to sand wood the right way](../how-to-sand-wood-the-right-way/). When a single shelf feels easy, a [simple bookshelf](../build-a-simple-bookshelf/) is the natural next build. If you want a structured, plan-based path from simple shelves to more advanced furniture builds, a full woodworking plans library can give you a clear next-step progression.
