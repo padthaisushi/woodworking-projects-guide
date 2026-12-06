@@ -1,8 +1,8 @@
 ---
-title: "Woodworking Mistakes Beginners Make (and How to Avoid Them)"
-description: "The most common woodworking mistakes beginners make, from measuring errors to finishing issues, and how to fix each one."
+title: "7 Woodworking Mistakes Beginners Make: Dry Fits, Blotchy Stain, Wood Movement"
+description: "Seven common beginner mistakes, from measuring errors and skipped dry fits to blotchy stain, wrong glue, and wood movement, with a fix for each."
 publishDate: 2026-08-22
-keywords: ["woodworking mistakes beginners make", "common beginner woodworking errors", "woodworking tips for beginners"]
+keywords: ["woodworking mistakes beginners make", "common beginner woodworking errors", "woodworking tips for beginners", "why is my stain blotchy beginner"]
 offerKey: "primary"
 category: "General Guides"
 faqs:
@@ -46,7 +46,7 @@ Using interior glue on an outdoor project, or under-clamping a joint, leads to f
 
 Applying stain or paint over poorly sanded wood highlights every imperfection instead of hiding it.
 
-**Fix:** Treat sanding as part of the finishing process, not a step to rush through beforehand.
+**Fix:** Treat sanding as part of the finishing process, not a step to rush through beforehand. Our guides on [sanding wood the right way](../how-to-sand-wood-the-right-way/) and [how to finish wood](../how-to-finish-wood/) walk through grit order and finish choices.
 
 ## 6. Buying Tools Before Knowing What's Needed
 

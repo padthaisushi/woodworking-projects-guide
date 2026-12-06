@@ -1,8 +1,8 @@
 ---
-title: "How to Measure and Mark Wood Accurately"
-description: "The measuring and marking habits that prevent the most common beginner woodworking mistakes."
+title: "How to Measure and Mark Wood: Pencil vs Marking Knife, Kerf, and Reference Edges"
+description: "When to use a pencil or a marking knife, how to allow for saw kerf, check a square, and cut matching parts to the same length without creeping errors."
 publishDate: 2026-08-15
-keywords: ["how to measure wood accurately", "wood marking techniques", "woodworking measuring tips"]
+keywords: ["how to measure wood accurately", "wood marking techniques", "woodworking measuring tips", "pencil vs marking knife woodworking"]
 offerKey: "primary"
 category: "Techniques & Skills"
 faqs:
@@ -39,7 +39,7 @@ More beginner projects go wrong from measuring and marking errors than from cutt
 1. Confirm your reference edge is actually straight and square.
 2. Mark with a square, not just a pencil dot.
 3. Double-check the measurement before cutting.
-4. Cut just outside your line, then sand or trim to the exact mark if precision matters.
+4. Cut just outside your line, then sand or trim to the exact mark if precision matters (see [how to sand wood the right way](../how-to-sand-wood-the-right-way/)).
 5. Clamp the board before you saw, and keep your marking hand well away from the blade path.
 
 ## Why This Skill Compounds

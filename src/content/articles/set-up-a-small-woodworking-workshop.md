@@ -1,8 +1,8 @@
 ---
-title: "How to Set Up a Small Woodworking Workshop at Home"
-description: "How to set up a functional woodworking workspace in a small garage, shed, or spare room without a huge budget."
+title: "Small Woodworking Shop Setup: Garage, Shed, or Spare Room (Layout, Dust, Power)"
+description: "How to fit a workbench, tool storage, dust control, and safe power into a small garage, shed, spare room, or apartment corner without a big budget."
 publishDate: 2026-08-20
-keywords: ["small woodworking workshop setup", "home woodworking shop ideas", "garage woodworking workshop for beginners"]
+keywords: ["small woodworking workshop setup", "home woodworking shop ideas", "garage woodworking workshop for beginners", "small garage woodworking shop layout"]
 offerKey: "primary"
 category: "General Guides"
 faqs:
@@ -44,4 +44,4 @@ You don't need a large, dedicated shop to start woodworking seriously — a well
 
 ## Growing Your Workshop Over Time
 
-Start with the basics and add equipment as specific projects require it, rather than trying to build a complete shop on day one. A structured woodworking plans library can help by clearly listing what each project needs, so your workshop grows in step with your actual project list.
+Start with the basics (our [hand tools vs power tools guide](../hand-tools-vs-power-tools/) can help you decide what to buy first) and add equipment as specific projects require it, rather than trying to build a complete shop on day one. A structured woodworking plans library can help by clearly listing what each project needs, so your workshop grows in step with your actual project list.
