@@ -1,8 +1,8 @@
 ---
-title: "How to Screw Into Wood Without Splitting It (Pilot Hole Size Chart)"
-description: "Why boards split when you drive a screw near the end, which pilot and clearance hole sizes to use for #6, #8, and #10 screws, and how to fix a split that already happened."
+title: "How to Screw Into Wood Without Splitting It (Pilot Hole Chart + Stripped Hole Fix)"
+description: "Pilot and clearance hole sizes for #6, #8, and #10 screws, why boards split near the end, and how to fix a split board or a stripped screw hole."
 publishDate: 2026-11-18
-keywords: ["how to screw into wood without splitting", "wood splitting when screwing near end", "pilot hole size chart", "pilot hole for #8 wood screw", "how to fix a split board screw"]
+keywords: ["how to screw into wood without splitting", "wood splitting when screwing near end", "pilot hole size chart", "pilot hole for #8 wood screw", "how to fix a split board screw", "how to fix a stripped screw hole in wood"]
 offerKey: "primary"
 category: "Techniques & Skills"
 faqs:
@@ -16,6 +16,8 @@ faqs:
     answer: "Screws with a cutting notch at the tip remove some wood as they go in, so they split boards less often than plain-tip screws, especially in softwood. They help, but near the end of a board or in dense hardwood a pilot hole is still the safer choice."
   - question: "Can I fix a board that split when I drove a screw?"
     answer: "Often, yes. Back the screw out, work wood glue into the crack, clamp it closed until the glue dries, then re-drill a correctly sized pilot hole and drive the screw again, ideally in a slightly different spot."
+  - question: "Can I use wood filler to fix a stripped screw hole?"
+    answer: "Most ordinary wood fillers are made for filling dents and nail holes, not for holding the threads of a screw, so a screw driven into filler alone tends to pull out again. For a hole that has to hold, glue in wooden toothpicks, a matchstick, or a dowel, let the glue dry, and drill a new pilot hole."
 ---
 
 A board that cracks the moment the screw head pulls tight is one of the most common beginner frustrations. The good news is that splitting is predictable, and almost always preventable with a correctly sized pilot hole and a little attention to where the screw goes.
@@ -80,6 +82,21 @@ Many construction and deck screws have a notch or cutting tip that removes a lit
 3. **Clamp it closed** across the crack and wipe off the squeeze-out. Let it dry for the time on the glue label.
 4. **Re-drill a correct pilot hole**, preferably in a slightly different position so the screw doesn't follow the same crack.
 5. **If the split runs the full length** or goes through a load-bearing part, replace the board instead. A glued crack is fine for a box or a planter; it isn't something to trust on a part that holds weight.
+
+## How to Fix a Stripped Screw Hole
+
+A stripped hole is the opposite problem: the screw spins and never tightens because the threads have chewed out the wood around them. It usually comes from a pilot hole that was too big, overdriving with a drill, or a screw that has been taken out and put back many times (hinges and flat-pack furniture are the usual suspects).
+
+Pick the fix by how badly the hole is damaged:
+
+1. **Slightly loose: try a longer or thicker screw.** If the part allows it, a screw one size thicker (for example #8 instead of #6) or a little longer will reach fresh wood. On a door hinge, a longer screw in the frame side can bite into the framing behind it. Check that a longer screw won't poke through the other side first.
+2. **Stripped but small: toothpicks or a matchstick and glue.** Dip a few wooden toothpicks in wood glue, push them into the hole until it is snug, and snap or cut them off flush. Let the glue dry fully (check the label), then drill a small pilot hole and drive the screw again. This works well for hinges, cabinet hardware, and light loads.
+3. **Badly stripped or oversized: glue in a dowel.** Drill the damaged hole out to a standard dowel size, such as 1/4" or 3/8", glue in a length of dowel, and trim it flush once dry. Then drill a new pilot hole into the dowel. A screw driven into the end of a dowel holds less well than one in the side of a board, so for anything heavy, also consider moving the screw to fresh wood a little to one side.
+4. **Can't repair it: move the screw.** Sometimes the simplest fix is to shift the hardware slightly so every screw lands in solid wood, then fill the old hole for looks.
+
+Ordinary wood filler is fine for hiding a hole, but it is not designed to hold screw threads, so don't count on it for a screw that carries load.
+
+To keep it from happening again: use the pilot hole size from the chart above, set your drill's clutch low, and finish the last turn by hand.
 
 ## Safety Notes
 

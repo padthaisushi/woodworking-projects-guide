@@ -14,6 +14,8 @@ faqs:
     answer: "After. Buying tools before knowing what a project needs is a common early-stage trap that drains budget without building skill — let your project list guide purchases."
   - question: "How do I avoid wood warping or cracking later?"
     answer: "Research wood movement basics before wide panel glue-ups, and leave appropriate gaps in outdoor projects to account for seasonal expansion and contraction."
+  - question: "Why does my screw keep spinning and won't tighten?"
+    answer: "The hole is stripped: the threads have torn out the wood, usually from a pilot hole that is too big or from driving the screw too hard. Small holes can be fixed with glued-in toothpicks and a new pilot hole; larger ones with a glued-in dowel. Our guide to screwing into wood without splitting covers both fixes and the pilot hole sizes that prevent it."
 ---
 
 Most early woodworking frustration traces back to a small set of repeatable mistakes — recognizing them early saves a lot of wasted material and motivation.
@@ -41,6 +43,8 @@ This leaves visible scratches that show up clearly once finish is applied, espec
 Using interior glue on an outdoor project, or under-clamping a joint, leads to failures that seem mysterious until you trace them back to adhesive choice.
 
 **Fix:** Match your glue to the project's environment — see our [wood glue guide](../choose-the-right-wood-glue/) for specifics.
+
+The same goes for screws: a pilot hole that is too small splits the board, and one that is too big strips. Our guide to [screwing into wood without splitting](../screw-into-wood-without-splitting/) has a pilot hole size chart and fixes for both.
 
 ## 5. Underestimating Finish Prep
 
