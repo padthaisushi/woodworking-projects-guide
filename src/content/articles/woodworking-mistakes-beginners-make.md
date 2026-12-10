@@ -42,7 +42,7 @@ This leaves visible scratches that show up clearly once finish is applied, espec
 
 Using interior glue on an outdoor project, or under-clamping a joint, leads to failures that seem mysterious until you trace them back to adhesive choice.
 
-**Fix:** Match your glue to the project's environment — see our [wood glue guide](../choose-the-right-wood-glue/) for specifics.
+**Fix:** Match your glue to the project's environment — see our [wood glue guide](../choose-the-right-wood-glue/) for specifics. In winter, also check the shop temperature: glue spread on cold boards in an unheated garage can dry white and weak (the glue guide covers [gluing in a cold shop](../choose-the-right-wood-glue/#gluing-in-a-cold-garage-or-shop)).
 
 The same goes for screws: a pilot hole that is too small splits the board, and one that is too big strips. Our guide to [screwing into wood without splitting](../screw-into-wood-without-splitting/) has a pilot hole size chart and fixes for both.
 
