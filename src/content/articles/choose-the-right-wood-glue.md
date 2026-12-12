@@ -54,7 +54,7 @@ Winter is when a lot of glue joints quietly fail. Every glue has a minimum tempe
 - **Expect slower cures.** Cold slows every glue. Give clamps more time than the bottle's warm-room figure, and wait longer before sanding or stressing the joint. Epoxy is especially slow in the cold — follow its cold-weather directions.
 - **Watch for a white, chalky glue line.** That is the classic sign the glue cured too cold. The joint is weak; take it apart, clean it, and re-glue in a warmer space.
 
-**Safety:** if you use a space heater, keep it well away from sawdust, rags, and finishing products, and never run a fuel-burning heater in a closed garage without proper ventilation — see our [woodworking safety guide](../woodworking-safety-tips-for-beginners/). Solvent-based finishes and some glues also give off fumes, so don't seal yourself into an unventilated room to keep warm.
+**Safety:** if you use a space heater, keep it well away from sawdust, rags, and finishing products, and never run a fuel-burning heater in a closed garage without proper ventilation — see our [woodworking safety guide](../woodworking-safety-tips-for-beginners/). Solvent-based finishes and some glues also give off fumes, so don't seal yourself into an unventilated room to keep warm. Finishing in winter has its own temperature rules; see [finishing in a cold garage](../how-to-finish-wood/#finishing-in-a-cold-garage-or-shop).
 
 ## Common Mistakes
 
