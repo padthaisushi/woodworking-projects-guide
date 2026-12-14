@@ -49,18 +49,23 @@ const updated = article.data.updatedDate;
 
 // 本文の <!-- cta --> を記事中盤の CTA（tid は m + スラッグ）に置き換える。
 // 記事本文にリンクを直書きしないルールを守るため、リンク先と文言は affiliate.ts から取る。
-const CTA_MARKER = /<!--\s*cta\s*-->/g;
+// <!-- cta:shedplans --> のようにキーを付けると、記事の offerKey 以外のオファーの中盤 CTA を出せる（比較記事用）。
+// キー付きの GoatCounter イベント名は cta-middle-<キー>-<スラッグ>。tid は同じ m+スラッグ（ClickBank 側で商品ごとに分かれる）。
+const CTA_MARKER = /<!--\s*cta(?::([a-z0-9]+))?\s*-->/g;
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const renderedHtml = article.rendered?.html ?? "";
 let bodyHtml: string | null = null;
 if (CTA_MARKER.test(renderedHtml)) {
-  const offer = getOffer(article.data.offerKey);
-  const href = hoplinkWithTid(offer.url, "middle", article.id);
-  const midCta =
-    `<div class="cta-middle"><p class="cta-pitch">${esc(offer.midLead)}</p>` +
-    `<a href="${esc(href)}" rel="nofollow sponsored noopener" target="_blank" data-goatcounter-click="cta-middle-${esc(article.id)}">${esc(offer.ctaText)} &rarr;</a></div>`;
-  bodyHtml = renderedHtml.replace(CTA_MARKER, midCta);
-} else if ((article.body ?? "").includes("<!-- cta -->")) {
+  bodyHtml = renderedHtml.replace(CTA_MARKER, (_m, key?: string) => {
+    const offer = getOffer(key ?? article.data.offerKey);
+    const href = hoplinkWithTid(offer.url, "middle", article.id);
+    const clickName = key ? `cta-middle-${key}-${article.id}` : `cta-middle-${article.id}`;
+    return (
+      `<div class="cta-middle"><p class="cta-pitch">${esc(offer.midLead)}</p>` +
+      `<a href="${esc(href)}" rel="nofollow sponsored noopener" target="_blank" data-goatcounter-click="${esc(clickName)}">${esc(offer.ctaText)} &rarr;</a></div>`
+    );
+  });
+} else if (/<!--\s*cta/.test(article.body ?? "")) {
   throw new Error(`<!-- cta --> marker in ${article.id} did not survive Markdown rendering`);
 }
 

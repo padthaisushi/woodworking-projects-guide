@@ -72,6 +72,56 @@ export const reviews: Record<string, ReviewData> = {
       "Plans don't teach technique",
     ],
   },
+  shedplans: {
+    product: "My Shed Plans (RyanShedPlans)",
+    priceChecked: "2026-12-14",
+    price: "$37 one-time on the checkout page (the sales page shows a $97 \"retail\" price and says it may rise to $297); optional add-ons from $7.95 to $14.95",
+    guarantee: "60-day money-back guarantee, processed by ClickBank",
+    bestFor: "Someone set on building a shed or small outbuilding who can read framing drawings and will check a plan's numbers before buying lumber",
+    criteria: [
+      {
+        name: "Shed range & focus",
+        score: 7.5,
+        note: "Shed-only library covering many sizes and roof styles (gable, gambrel, hip, saltbox and more), according to the sales page. The 12,000 plan count can't be checked.",
+      },
+      {
+        name: "Ease of following",
+        score: 6.5,
+        note: "The free 8x12 sample has a full materials list, cut sizes in the steps and clear framing drawings, but also a few mismatches between the text, the drawings and the list.",
+      },
+      {
+        name: "Value for the price",
+        score: 7.5,
+        note: "$37 is small next to the materials for even a small shed. Less compelling if one free plan already covers the shed you want.",
+      },
+      {
+        name: "Guarantee & support",
+        score: 7,
+        note: "60-day refund window through ClickBank and a custom plan request (promised within two weeks), but no one checks your foundation or local rules.",
+      },
+      {
+        name: "Sales page honesty",
+        score: 3.5,
+        note: "\"Build ANY shed in a weekend with zero experience\", a claim that one person designed all 12,000 plans, three different \"full\" prices, and testimonials we can't check.",
+      },
+    ],
+    scoreBasis:
+      "The overall score is the simple average of the five criteria, rounded to one decimal place. We scored from the official sales page, the checkout page and the free 8x12 sample plan (all checked 2026-12-14), not from building a shed from the paid library, and we cap every criterion at 8 when we haven't used the product.",
+    pros: [
+      "Focused on sheds and outbuildings, with many roof styles",
+      "Free 30-page sample plan you can judge before buying",
+      "Sample includes a materials list, fasteners and framing drawings",
+      "Low one-time price at the time we checked",
+      "60-day refund window and a custom plan request",
+    ],
+    cons: [
+      "Plan count and \"designed by me\" claims can't be verified",
+      "Sample plan has a few text vs. drawing mismatches",
+      "Sales page oversells how easy and fast a shed is",
+      "Three different \"full\" prices and upsells at checkout",
+      "Doesn't cover permits, codes or your site conditions",
+    ],
+  },
 };
 
 export function getReview(key: string): ReviewData {

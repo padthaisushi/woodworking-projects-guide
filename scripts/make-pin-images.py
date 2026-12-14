@@ -78,6 +78,11 @@ SITES = {
         "bg": (74, 48, 32),
         "accent": (255, 183, 77),
         "pins": {
+            "my-shed-plans-review": (
+                "My Shed Plans: Honest Review",
+                "What the free 8x12 sample plan shows - and the sales page claims to doubt",
+                "Score, price & pros/cons",
+            ),
             "how-to-finish-wood": (
                 "Stain, Paint, or Polyurethane?",
                 "How to choose a wood finish - plus finishing in a cold garage",

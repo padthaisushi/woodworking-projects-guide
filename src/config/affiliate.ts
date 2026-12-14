@@ -25,6 +25,18 @@ export const affiliateOffers: Record<string, AffiliateOffer> = {
     pitch:
       "TedsWoodworking is a large library of woodworking plans with step-by-step instructions, diagrams and materials lists for projects from beginner to advanced.",
   },
+  // My Shed Plans（ClickBank ベンダーID: SHEDPLANS、販売ページ上の名称は RyanShedPlans）。
+  // 暗号化ホップリンクは管理画面で発行するため、ここでは affiliate/vendor 指定の形式を使う（2026-12-14 に転送先 myshedplans.com を確認）。
+  shedplans: {
+    name: "My Shed Plans",
+    url: "https://hop.clickbank.net/?affiliate=masashi55k&vendor=SHEDPLANS",
+    ctaText: "See the Shed Plans Package",
+    topLead: "Planning a shed?",
+    midLead:
+      "If a shed-focused library fits your project, you can check the current price, the free sample plan, and the refund terms on the official page.",
+    pitch:
+      "My Shed Plans (sold as RyanShedPlans) is a shed-focused plan library with materials lists, cutting lists and framing drawings, sold for a one-time price through ClickBank.",
+  },
 };
 
 export function getOffer(offerKey: string): AffiliateOffer {
