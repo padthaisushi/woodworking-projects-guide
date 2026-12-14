@@ -1,5 +1,5 @@
 ---
-title: "5 Basic Wood Joints for Beginners (Butt, Rabbet, Dado, Pocket Hole, Miter)"
+title: "5 Beginner Wood Joints: Butt, Rabbet, Dado, Pocket Hole, Miter"
 description: "What each beginner wood joint is, when to use it for shelves, boxes, cabinets, or frames, and the mistakes that make joints loose or weak."
 publishDate: 2026-08-14
 keywords: ["basic wood joinery techniques", "beginner wood joints", "types of wood joints explained", "butt rabbet dado pocket hole miter joints"]

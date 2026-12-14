@@ -1,5 +1,5 @@
 ---
-title: "How to Measure and Mark Wood: Pencil vs Marking Knife, Kerf, and Reference Edges"
+title: "How to Measure and Mark Wood Accurately: Pencil vs Marking Knife"
 description: "When to use a pencil or a marking knife, how to allow for saw kerf, check a square, and cut matching parts to the same length without creeping errors."
 publishDate: 2026-08-15
 keywords: ["how to measure wood accurately", "wood marking techniques", "woodworking measuring tips", "pencil vs marking knife woodworking"]

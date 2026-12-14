@@ -1,5 +1,5 @@
 ---
-title: "How to Build a Planter Box From Cedar Fence Pickets (Cut List Included)"
+title: "How to Build a Cedar Fence Picket Planter Box (Cut List)"
 description: "A beginner planter box plan that uses three cedar fence pickets and one 2x2 — with a full cut list, no table saw, and no angled cuts."
 publishDate: 2026-11-16
 keywords: ["cedar fence picket planter box", "fence picket planter box plans", "cheap DIY planter box", "planter box cut list", "planter box without a table saw"]

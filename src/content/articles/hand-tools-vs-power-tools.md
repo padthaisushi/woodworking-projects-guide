@@ -1,5 +1,5 @@
 ---
-title: "Hand Tools vs Power Tools for Beginners: Cost, Noise, Space, and First Tools to Buy"
+title: "Hand Tools vs Power Tools for Beginners (+ What to Buy First)"
 description: "Hand tools or power tools first? Compare cost, noise, space, and speed, plus a mixed starter kit and which power tool most beginners buy first."
 publishDate: 2026-08-11
 keywords: ["hand tools vs power tools woodworking", "should beginners use power tools", "hand tool woodworking for beginners", "first power tool for beginner woodworking"]

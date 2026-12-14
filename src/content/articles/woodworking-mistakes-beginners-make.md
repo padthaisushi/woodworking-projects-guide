@@ -1,5 +1,5 @@
 ---
-title: "7 Woodworking Mistakes Beginners Make: Dry Fits, Blotchy Stain, Wood Movement"
+title: "7 Woodworking Mistakes Beginners Make: Dry Fits, Stain, Movement"
 description: "Seven common beginner mistakes, from measuring errors and skipped dry fits to blotchy stain, wrong glue, and wood movement, with a fix for each."
 publishDate: 2026-08-22
 keywords: ["woodworking mistakes beginners make", "common beginner woodworking errors", "woodworking tips for beginners", "why is my stain blotchy beginner"]

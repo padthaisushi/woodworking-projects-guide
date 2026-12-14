@@ -1,5 +1,5 @@
 ---
-title: "How to Build a Simple Wall Shelf From a 1x10 Board (Brackets or Ledger)"
+title: "How to Build a Simple Wall Shelf From a 1x10 (Brackets or Ledger)"
 description: "A beginner wall shelf from one 1x10 or 1x12 board: cut, sand 120 to 220 grit, level the brackets or ledger, and screw into studs so it holds books."
 publishDate: 2026-08-05
 keywords: ["how to build a simple wooden shelf", "beginner shelf woodworking project", "DIY wooden shelf", "1x10 wall shelf with brackets"]

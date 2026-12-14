@@ -1,5 +1,5 @@
 ---
-title: "Small Woodworking Shop Setup: Garage, Shed, or Spare Room (Layout, Dust, Power)"
+title: "Small Woodworking Shop Setup: Garage, Shed, or Spare Room"
 description: "How to fit a workbench, tool storage, dust control, and safe power into a small garage, shed, spare room, or apartment corner without a big budget."
 publishDate: 2026-08-20
 keywords: ["small woodworking workshop setup", "home woodworking shop ideas", "garage woodworking workshop for beginners", "small garage woodworking shop layout"]

@@ -1,5 +1,5 @@
 ---
-title: "How to Screw Into Wood Without Splitting It (Pilot Hole Chart + Stripped Hole Fix)"
+title: "How to Screw Into Wood Without Splitting (Pilot Hole Chart)"
 description: "Pilot and clearance hole sizes for #6, #8, and #10 screws, why boards split near the end, and how to fix a split board or a stripped screw hole."
 publishDate: 2026-11-18
 keywords: ["how to screw into wood without splitting", "wood splitting when screwing near end", "pilot hole size chart", "pilot hole for #8 wood screw", "how to fix a split board screw", "how to fix a stripped screw hole in wood"]

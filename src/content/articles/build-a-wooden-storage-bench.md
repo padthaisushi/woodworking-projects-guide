@@ -38,6 +38,38 @@ A storage bench combines two useful functions — seating and hidden storage —
 6. **Add a lid support** (a simple hinged stay or a wooden prop stick) so the lid doesn't slam shut on hands.
 7. **Sand and finish** the entire piece, including the underside of the lid.
 
+## Choosing a Size
+
+There's no single correct size, but a few numbers help you plan:
+
+- **Seat height.** Many chairs and benches have a seat around 17–19 inches (43–48 cm) from the floor. If you plan to add a cushion, subtract its thickness from the box height.
+- **Depth.** About 15–18 inches (38–46 cm) is comfortable for sitting and still fits in an entryway or at the end of a bed.
+- **Length.** Decide based on where it will go. Longer benches need a center support (step 3) so the lid and bottom don't sag.
+
+Write the finished outside dimensions down first, then work out each panel's size from them. Remember that the front and back either overlap the side panels or fit between them, depending on how you join the corners. Getting that wrong is the most common cutting error on box builds.
+
+## Material Options
+
+- **3/4-inch plywood** is stable, comes in wide sheets, and doesn't need edge-gluing. Cover or fill the exposed edges with edge banding or a thin strip of solid wood before finishing.
+- **Solid boards** look nice, but wide panels need to be edge-glued from narrower boards, and solid wood expands and contracts across the grain with humidity. Leave room for that movement, especially on the lid.
+- **The bottom** can be thinner (around 1/2 inch) if it sits on cleats or in a groove, as long as it doesn't need to carry a lot of weight.
+
+## Hinge and Lid Details
+
+1. **Plan the overhang.** A lid that overhangs the box by about 1/2 to 1 inch on the front and sides is easy to grab and hides small gaps.
+2. **Mark hinge positions with the lid in place.** Set the lid on the box, align the overhang, and mark both parts at the same time.
+3. **Drill pilot holes for every hinge screw.** Hinge screws are small and split thin edges easily — see our [guide to screwing into wood without splitting](../screw-into-wood-without-splitting/).
+4. **Fit the lid support last.** Follow the manufacturer's mounting instructions. Many lid supports are rated for a certain lid weight, so weigh or estimate the lid before you buy one.
+5. **Test with the bench loaded.** Open and close the lid several times, sit on it, and check that nothing rubs or binds.
+
+## Adding a Seat Cushion
+
+A cushion makes the bench much more comfortable for longer sitting. The simplest approach is a separate cushion cut to the lid size, so it can be lifted off and washed. If you'd rather attach it, glue foam to a thin plywood panel, wrap it in fabric stapled underneath, and screw the panel to the lid from below with screws short enough not to come through the top. Check that the lid support can still hold the extra weight.
+
+## Finishing Tips
+
+Finish the inside as well as the outside. A coat on every surface helps the panels take on and release moisture more evenly, which reduces warping. Use a finish that has fully cured before storing fabric or toys inside, since some finishes give off an odor for days. Our [wood finishing guide](../how-to-finish-wood/) covers how to choose one and how long to wait between coats.
+
 ## Common Mistakes
 
 - Under-building the base structure, resulting in a bench that flexes or fails under sitting weight.

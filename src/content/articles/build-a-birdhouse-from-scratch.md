@@ -1,5 +1,5 @@
 ---
-title: "How to Build a Birdhouse: Entrance Hole Size, Drainage, and Ventilation"
+title: "How to Build a Birdhouse: Entrance Hole Size, Drainage, Vents"
 description: "Beginner birdhouse steps: entrance hole and floor size, drainage and vent holes, a removable roof for cleaning, and why to skip the perch and interior paint."
 publishDate: 2026-08-07
 keywords: ["how to build a birdhouse", "DIY birdhouse plans", "beginner birdhouse woodworking project", "birdhouse entrance hole size drainage ventilation"]

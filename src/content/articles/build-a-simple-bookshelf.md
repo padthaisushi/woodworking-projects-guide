@@ -1,5 +1,5 @@
 ---
-title: "How to Build a Simple Bookshelf: Dados vs Pocket Holes and Preventing Sag"
+title: "How to Build a Simple Bookshelf: Dados vs Pocket Holes, No Sag"
 description: "Build a sturdy beginner bookshelf: matching shelf marks, dado or pocket-hole joints, a plywood back to stop racking, and how to keep shelves from sagging."
 publishDate: 2026-08-17
 keywords: ["how to build a simple bookshelf", "DIY bookshelf plans", "beginner bookshelf woodworking project", "dado vs pocket hole bookshelf"]
@@ -35,6 +35,40 @@ A basic bookshelf is a great step up from smaller projects — it introduces dad
 5. **Glue and assemble the frame**, clamping while checking diagonals for square.
 6. **Attach the back panel.** A full plywood back significantly improves rigidity and helps keep the whole unit square over time.
 7. **Sand and finish** once assembly is complete and glue has fully cured.
+
+## Dados vs Pocket Holes: Which Should You Use?
+
+Both work for a beginner bookshelf. The right choice mostly depends on your tools.
+
+| | Dado joints | Pocket holes |
+|---|---|---|
+| Tools | Router with a straightedge guide, or a table saw with a dado blade | Pocket-hole jig, drill, and pocket screws |
+| How it holds | Each shelf sits in a groove, so the side panels support it from below | Angled screws pull the shelf against the side panel |
+| Appearance | Clean, with no screw holes on the outside | Holes go on the underside of the shelf, where they're mostly hidden |
+| Room for error | Groove must match the shelf thickness closely | More forgiving of small measuring errors |
+
+**Plywood tip for dados:** 3/4-inch plywood is often slightly thinner than its nominal size, so a 3/4-inch router bit can leave a loose groove. Test your cut on a scrap and compare it to an actual shelf board before cutting the sides.
+
+## How to Keep Shelves From Sagging
+
+Sag depends on the shelf material, its thickness, its span, and how heavy the load is. Books are heavy, so it's worth planning for:
+
+- **Keep spans moderate.** Shorter shelves sag less. If you want a wide bookshelf, add a vertical divider in the middle so each shelf has a shorter span.
+- **Use thicker material,** or glue a strip of solid wood (about 1 to 1-1/2 inches tall) to the front edge of each shelf. The strip stiffens the shelf and also covers the plywood edge.
+- **Attach the shelf to the back panel.** A few screws through the back into the rear edge of each shelf supports it along its length.
+- **Check over time.** Even a well-built shelf can bow slightly under a heavy load. If you notice it, flip the shelf over or add support before the bow becomes permanent.
+
+## Check for Square Before the Glue Sets
+
+After clamping the frame, measure both diagonals — corner to corner, in both directions. If the two numbers match, the frame is square. If they don't, push gently on the corners of the longer diagonal, or shift a clamp at a slight angle, until they match. Then attach the back panel, which locks it square.
+
+## Finish Before or After Assembly?
+
+Inside corners are hard to sand and brush neatly once the shelf is built. Many builders sand all the parts to their final grit before assembly, and some apply the first coat of finish too. If you do, keep finish off the surfaces that will be glued — glue doesn't bond well to a finished surface. Masking tape on the dado grooves and shelf ends works well. Wipe away glue squeeze-out right away so it doesn't leave blotches, then finish with the remaining coats after assembly.
+
+## Anchor It to the Wall
+
+A tall bookshelf can tip forward, especially if a child climbs it or the top shelves are heavily loaded. Use an anti-tip kit or furniture strap, and fasten it into a wall stud or with anchors rated for your wall type. This is easy to do at installation and hard to remember later.
 
 ## Common Mistakes
 

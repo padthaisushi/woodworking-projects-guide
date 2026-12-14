@@ -1,5 +1,5 @@
 ---
-title: "PVA vs Polyurethane vs Epoxy: Which Wood Glue to Use (Plus Gluing in a Cold Garage)"
+title: "PVA vs Polyurethane vs Epoxy: Which Wood Glue? (+ Cold Garage)"
 description: "When to use PVA, polyurethane, epoxy, or CA glue — indoor vs outdoor, gap-filling, clamping, cure time, and why glue dries white and weak in a cold winter shop."
 publishDate: 2026-08-12
 keywords: ["best wood glue for beginners", "how to choose wood glue", "wood glue types explained", "PVA vs polyurethane vs epoxy wood glue", "wood glue minimum temperature cold garage"]
@@ -44,6 +44,10 @@ Most woodworking glue-ups fail from either the wrong glue choice or poor clampin
 - Apply an even, thin layer to both mating surfaces for the strongest bond.
 - Clamp with enough pressure to see slight glue squeeze-out, then wipe excess immediately with a damp cloth before it dries.
 - Respect the glue's full cure time (often 24 hours) before stressing the joint, even if it feels solid sooner.
+
+## Do a Dry Run Before Every Glue-Up
+
+Once glue goes on, you only have a limited time to get everything aligned and clamped — the open time printed on the bottle. Before applying any glue, assemble the parts without it and put on every clamp you'll need. This shows you whether the joints close fully, which clamps go where, and whether you need a helper. Lay out a damp rag, cauls (scrap blocks that protect the surface from the clamp jaws), and a square before you start. On larger assemblies, glue in stages, for example two sides first, rather than all at once.
 
 ## Gluing in a Cold Garage or Shop
 

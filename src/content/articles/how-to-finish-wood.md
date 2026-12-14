@@ -1,5 +1,5 @@
 ---
-title: "How to Finish Wood: Stain vs Paint vs Polyurethane (Plus Finishing in a Cold Garage)"
+title: "How to Finish Wood: Stain vs Paint vs Polyurethane + Cold Garage"
 description: "Stain, paint, or clear coat? How to choose a wood finish, apply it in thin coats, and get polyurethane to dry in a cold winter garage or shop."
 publishDate: 2026-08-16
 keywords: ["how to finish wood", "stain vs paint wood", "wood sealant guide", "polyurethane in cold garage"]
@@ -45,6 +45,10 @@ Not sure which wood to start with? Our guide to the [best wood for beginners](..
 2. **Apply thin, even coats.** Multiple thin coats produce better results than one thick, uneven one, for both stain and clear finishes.
 3. **Sand lightly between coats** of clear finish (not stain) to remove dust nibs and improve adhesion of the next layer.
 4. **Let each coat fully cure** before handling or applying the next, following the product's recommended time.
+
+## Test on a Scrap First
+
+Before you finish the real project, finish a scrap cut from the same board. Sand it to the same grit as the project, apply the same stain or paint, and put on the topcoat you plan to use. This shows you the real color, whether the wood blotches, and how many coats you need. Label the scrap with the products you used. Over time, you'll have a small set of samples to choose from on future projects.
 
 ## Finishing in a Cold Garage or Shop
 
