@@ -27,6 +27,7 @@ Starting with small, achievable projects builds real skill and confidence faster
 4. **Coasters** — a tiny, low-risk project for practicing clean cuts and finishing.
    - Another tiny one: a [phone stand cut from a 2x4 scrap](../scrap-wood-phone-stand/) with only a hand saw and a chisel — a quick handmade gift.
    - Or a pair of [bookends glued up from 2x4 scraps](../2x4-scrap-bookends/) — square cuts, a flat glue-up, and non-slip pads.
+   - Or a [set of four wooden coasters from a 1x4 offcut](../scrap-wood-coasters-hand-tools/) — four square cuts and a water-resistant finish.
 5. **A key holder or wall hook rack** — combines a shelf-like base with basic hardware installation.
 6. **A birdhouse** — introduces angled cuts and functional design.
 7. **A step stool** — a compact project that introduces basic leg-and-frame construction.

@@ -111,6 +111,7 @@ The stand can be left bare, but a finish keeps it clean when it is handled every
 - **Two-device stand:** Make the block 8" wide and cut two slots of different widths, one for a phone and one for an e-reader.
 - **Business-card or photo holder:** The same block with a narrow 1/8" saw-kerf slot holds cards, place cards, or small prints.
 - **Hardwood gift version:** A walnut, cherry, or oak offcut with an oil finish looks more finished as a present, and the extra weight makes it steadier.
+- **Desk gift set:** Pair the stand with a [set of wooden coasters from a 1x4 offcut](../scrap-wood-coasters-hand-tools/) made from the same wood.
 
 ## Where to Go From Here
 
