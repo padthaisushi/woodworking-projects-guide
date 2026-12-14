@@ -28,6 +28,40 @@ More beginner projects go wrong from measuring and marking errors than from cutt
 4. **Account for blade thickness (kerf).** When cutting multiple pieces to length, decide whether your mark represents the cut line itself or the edge of the waste side, and stay consistent.
 5. **Work from a single reference edge.** Measuring repeatedly from the same "true" edge, rather than from the last cut, prevents accumulated error across multiple pieces.
 
+## The Basic Measuring and Marking Kit
+
+You don't need much to measure and mark accurately. A good starter kit is:
+
+- **A tape measure** with a firm, straight hook, for longer measurements
+- **A combination square,** for marking square lines and checking corners
+- **A steel rule,** for short, precise measurements
+- **A sharp pencil** (a mechanical pencil gives a consistent fine line)
+- **A marking knife,** once you start cutting joints
+
+Use the same tape for the whole project. Tapes from different brands can differ slightly, and switching midway is one of the most common sources of small errors.
+
+## Pencil or Marking Knife?
+
+A pencil line is easy to see and fine for rough cuts and construction lumber. Its downside is width: a thick line can be wide enough that two people cutting "on the line" end up with parts of different lengths. A marking knife leaves a very fine line and cuts the surface fibers, which also helps prevent splintering when you saw. A common approach is to lay out with pencil, then use a knife for final joint lines.
+
+## Using a Story Stick
+
+For repeated measurements, such as shelf positions on both sides of a bookcase, a story stick is often more accurate than a tape. A story stick is simply a straight strip of wood on which you mark all the key positions once. You then transfer those marks directly to each part. Because you're copying marks rather than reading numbers, there's no chance of misreading the tape or forgetting a measurement.
+
+## Marking Waste and Reference Faces
+
+Mark an X on the waste side of every line before you cut. It takes a second and prevents one of the most common mistakes: cutting on the wrong side and ending up a blade's width short. It also helps to mark one face and one edge of each board as your reference surfaces, so every measurement starts from the same place.
+
+## Marking Matching Parts Together
+
+When several parts must be the same length, such as the legs of a table or the sides of a box, line them up side by side with their ends flush and mark across all of them at once with a square. This guarantees the marks are in exactly the same place on every piece. Better still, cut them with a stop block clamped to your saw's fence, so the length is set by the block rather than by a fresh measurement each time.
+
+Label parts as you go, too. A quick note like "left side" or "shelf 2" in pencil saves confusion at assembly time, especially on projects with many similar-looking pieces.
+
+## Checking Your Square
+
+A square that isn't square will quietly throw every project off. To check it, hold the stock against a straight edge and draw a line along the blade, then flip the square over and draw a second line from the same point. If the lines don't overlap exactly, the square is out. Inexpensive squares are often fine, but check them when you buy them and after any drops.
+
 ## Common Mistakes
 
 - Mixing up which side of the line is "waste," leading to pieces that are slightly too short.

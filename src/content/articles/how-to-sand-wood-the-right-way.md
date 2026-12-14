@@ -37,6 +37,36 @@ Sandpaper grit numbers indicate coarseness — lower numbers are coarser, higher
 4. **Check under raking light.** Angle a light source across the surface to spot missed scratches or uneven areas before finishing.
 5. **Ease sharp edges lightly.** A few light passes on edges and corners prevent finish from wearing through quickly at high-contact points.
 
+## Hand Sanding vs. Power Sanding
+
+You don't need a power sander to get a good result. For small projects, a sheet of sandpaper wrapped around a flat block works well and gives you a lot of control. Always use a block on flat surfaces: sanding with your fingertips alone tends to round over edges and leave shallow dips you'll only notice once finish goes on.
+
+A random orbit sander saves a lot of time on larger surfaces like tabletops and shelves. It moves in a pattern that leaves fewer obvious scratches than a simple vibrating sander, but it still needs a slow, steady pace. Many woodworkers use a power sander for the early grits and finish by hand with the grain at the final grit.
+
+## How to Tell When You're Done With a Grit
+
+The goal of each grit is to remove the scratches left by the previous one, nothing more. A simple trick is to draw light pencil squiggles across the surface before you start a new grit. Sand until the pencil marks are gone evenly across the whole board, then move on. If some areas still show pencil, keep going there rather than jumping ahead.
+
+Look at the surface under a light held low and to the side. Scratches running across the grain or circular swirls will stand out much more clearly than under overhead light.
+
+## Sanding Edges, Corners and Curves
+
+Edges and corners take wear first, so they deserve care. Keep your block flat on edges to avoid rocking it, which rounds the surface unevenly. For curves and profiles, wrap the paper around a dowel, a piece of foam, or a shaped block that roughly matches the curve. Sand inside corners by hand, since power sanders can't reach them cleanly and tend to dig into the neighbouring surface.
+
+## Raising the Grain Before Water-Based Finishes
+
+Water-based stains and finishes make wood fibers swell and stand up, leaving the surface feeling rough after the first coat. To prevent this, wipe the sanded surface with a lightly damp cloth, let it dry fully, and then sand very lightly with your final grit. This knocks down the raised fibers before you apply finish, so the first coat goes on smoother.
+
+## Sanding Plywood and Softwoods
+
+Plywood has a very thin face veneer, sometimes thinner than a sheet of paper. Aggressive sanding with coarse grits can cut straight through it and expose the glue layer underneath, which can't be hidden. Start plywood at 150 or 180 grit, keep the sander moving, and go especially gently near the edges.
+
+Softwoods like pine have soft and hard bands in each growth ring. Heavy sanding removes the soft parts faster, leaving a wavy surface and sometimes blotchy stain. Use a sanding block, light pressure, and don't linger in one spot. If blotching is a concern, test your finish on a scrap first.
+
+## Looking After Your Sandpaper
+
+Clogged paper stops cutting and starts polishing, which wastes time and can cause burn marks. Tap or brush the paper clean regularly, and replace it as soon as it stops cutting well; worn paper is a false economy. Store sheets flat and dry. Dust collection helps both the paper and your lungs, so connect your sander to a shop vacuum when you can.
+
 ## Common Mistakes
 
 - Sanding across the grain, especially with power sanders, leaving visible swirl marks.

@@ -35,6 +35,36 @@ A simple wooden shelf is one of the best first projects in woodworking — it te
 5. **Attach the shelf.** Set the board onto the brackets and secure it with screws from underneath, or glue and clamp if using a ledger-strip method.
 6. **Finish the wood.** Apply stain, paint, or a clear sealant once everything is dry-fit and sanded to your liking.
 
+## Brackets or a Ledger: Which to Choose?
+
+**Brackets** are the simplest option. They're visible, so they become part of the look, and they work well for bookshelves or kitchen shelves that carry weight. Choose brackets sized so they support most of the shelf's depth.
+
+**A ledger strip** is a narrow strip of wood screwed to the wall, with the shelf resting on top of it and fixed down. It gives a cleaner look with little visible hardware, and it spreads the load along the wall. A ledger works best when it can be screwed into several studs.
+
+If you're unsure, brackets are more forgiving for a first project.
+
+## Finding Studs and Choosing Fasteners
+
+For anything heavier than a few decorative items, fix your brackets or ledger into wall studs. Use a stud finder, then confirm by drilling a small test hole or driving a thin nail where the bracket will cover it. In many North American homes, studs are spaced 16 inches apart on center, but always check your own wall.
+
+If a stud isn't where you need it, use wall anchors rated for the load, and keep heavy items off that shelf. For masonry walls, use masonry bits and anchors made for brick or concrete.
+
+## Preventing Sag
+
+A shelf sags when the span between supports is too long for the board, especially under books. Keep the distance between brackets reasonably short, and use a thicker or stiffer board for heavy loads. You can also glue a strip of wood along the front edge of the shelf, on its edge, which stiffens the shelf noticeably and gives it a thicker, more finished look.
+
+## Finishing Before or After Installing?
+
+It's usually easier to finish the shelf before you hang it. You can lay it flat, cover every face evenly, and avoid drips running down the wall. Let the finish cure fully before loading it with books, since some finishes stay soft for days. If you're painting the brackets to match the wall, do that before installation too. Our guide on [how to finish wood](../how-to-finish-wood/) covers the main choices.
+
+## Choosing and Checking Your Board
+
+Pick a board that's flat and straight at the store. Sight down its length from one end to spot any bow or twist, and check for large knots, especially near the ends where screws will go. A slightly cupped board can sometimes be turned so the cup faces down onto the brackets, but a twisted board will rock and is best left behind. Let the board sit in the room where it will be installed for a day or two if you can, so it adjusts to the indoor humidity before you cut and finish it.
+
+## Make a Simple Cut List
+
+Even for a single shelf, writing down the parts and sizes helps. Note the board length, the bracket or ledger positions, and the screw sizes before you go to the store. This avoids buying the wrong length of board or the wrong screws, and makes the build itself faster. Our free, printable [Beginner Cut-List Template](../../cut-list-template/) can help.
+
 ## Common Mistakes
 
 - Skipping a stud finder and relying only on wall anchors for a heavier shelf.
