@@ -12,9 +12,9 @@ const { reviewKey, extra } = Astro.props;
 const r = getReview(reviewKey);
 const score = overallScore(r);
 ---
-<section class="verdict" aria-label="The short version">
+<section class="verdict" aria-label="Our verdict in numbers">
   <div class="verdict-head">
-    <p class="verdict-title">The short version: {r.product}</p>
+    <p class="verdict-title">Our verdict in numbers: {r.product}</p>
     <p class="verdict-score"><a href="#our-score"><strong>{score.toFixed(1)}</strong>/10</a></p>
   </div>
   <ul>

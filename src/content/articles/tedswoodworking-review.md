@@ -8,6 +8,13 @@ offerKey: "primary"
 category: "General Guides"
 reviewKey: "teds"
 image: "images/og/tedswoodworking-review.png"
+offerBox:
+  quickTake:
+    - "**What it is:** a big library of woodworking plans you pay for once, sold through ClickBank."
+    - "**Best part:** a huge range of projects, each with drawings and cut lists, searchable by difficulty."
+    - "**Good fit:** you know the basics and want plenty of ready-made projects to choose from."
+    - "**Not for:** anyone who wants one polished plan for a single piece, or lessons in technique."
+    - "**Low-risk look:** you get 60 days to open the plans you'd actually build and ask for a refund if they don't suit you."
 faqs:
   - question: "Is TedsWoodworking legit?"
     answer: "It's a real digital product sold through ClickBank, a long-running marketplace for downloadable products, and buyers get access to a members area of plans. Whether it's worth it depends on what you expect: it's a very large plan collection at a low one-time price, but claims like the exact plan count and that every plan was built and tested can't be checked from outside, so judge it by the plans you actually open."
@@ -50,14 +57,6 @@ It's a digital library of woodworking plans by Ted McGrath, sold through ClickBa
 - **One-time price.** At the time we checked, the offer was a single payment for lifetime access rather than a subscription. If you build even a few projects a year that you'd otherwise buy individual plans for, the math can work out.
 - **A refund window.** The 60-day guarantee gives you time to open plans for projects you actually want to build and judge them yourself.
 
-## What to Be Skeptical Of
-
-- **The numbers are hard to verify.** The sales page says every one of the 16,000 plans is original and was built and tested in the workshop. It also describes a team producing about five new plans a week over roughly 25 years, which works out to well under 16,000. We can't check the count or the testing claim, so don't buy on the strength of them.
-- **Expect uneven quality.** Any collection this large is unlikely to be uniform. Expect drawing styles and the level of detail to vary from plan to plan. Before you buy lumber, read the whole plan, check that the parts add up, and confirm the board sizes use actual dimensions (a 2x4 is 1-1/2" x 3-1/2").
-- **Heavy urgency.** The page warns that the one-time price may end within days and that the product is "transitioning" to a monthly fee. That kind of pressure is common on ClickBank sales pages. Make the decision on your own timeline; the refund window matters more than the countdown.
-- **Bonuses you may not use.** The CAD viewer is only useful if you edit drawings on a computer, and the business guide only matters if you plan to sell your work. Don't count them as part of the value unless you'll use them.
-- **A plan isn't a teacher.** Plans tell you what to cut. They don't teach you how to make a square crosscut, set a pilot hole, or clamp a glue-up. If you're new, pair any plan with technique guides like [how to measure and mark wood](../how-to-measure-and-mark-wood/) and [basic joinery](../basic-wood-joinery-techniques/).
-
 ## Who It's For (and Who Should Skip It)
 
 **A good fit if you:**
@@ -81,6 +80,16 @@ It's a digital library of woodworking plans by Ted McGrath, sold through ClickBa
 When we checked on 2026-12-14, the sales page offered **lifetime access for a one-time payment of $67**, and said the standard membership is moving to $39 per month. Physical copies on DVD or USB were offered for an extra fee. The page offers a **60-day money-back guarantee**, and the purchase is processed by ClickBank.
 
 Sales page offers change, so confirm the price and terms at checkout. If you buy, note the date and open several plans you'd really build during the first couple of weeks, so you can make a refund decision in good time.
+
+<!-- scores -->
+
+## What to Be Skeptical Of
+
+- **The numbers are hard to verify.** The sales page says every one of the 16,000 plans is original and was built and tested in the workshop. It also describes a team producing about five new plans a week over roughly 25 years, which works out to well under 16,000. We can't check the count or the testing claim, so don't buy on the strength of them.
+- **Expect uneven quality.** Any collection this large is unlikely to be uniform. Expect drawing styles and the level of detail to vary from plan to plan. Before you buy lumber, read the whole plan, check that the parts add up, and confirm the board sizes use actual dimensions (a 2x4 is 1-1/2" x 3-1/2").
+- **Heavy urgency.** The page warns that the one-time price may end within days and that the product is "transitioning" to a monthly fee. That kind of pressure is common on ClickBank sales pages. Make the decision on your own timeline; the refund window matters more than the countdown.
+- **Bonuses you may not use.** The CAD viewer is only useful if you edit drawings on a computer, and the business guide only matters if you plan to sell your work. Don't count them as part of the value unless you'll use them.
+- **A plan isn't a teacher.** Plans tell you what to cut. They don't teach you how to make a square crosscut, set a pilot hole, or clamp a glue-up. If you're new, pair any plan with technique guides like [how to measure and mark wood](../how-to-measure-and-mark-wood/) and [basic joinery](../basic-wood-joinery-techniques/).
 
 ## How It Compares to Other Plan Sources
 

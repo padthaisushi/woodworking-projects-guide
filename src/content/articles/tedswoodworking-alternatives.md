@@ -9,6 +9,14 @@ category: "General Guides"
 reviewKey: "teds"
 verdictExtra: "You want one specific piece done right (a single paid plan), you want to learn technique (a magazine membership), or you haven't finished a first project yet (free plans)."
 image: "images/og/tedswoodworking-alternatives.png"
+offerBox:
+  title: "The benchmark: TedsWoodworking"
+  quickTake:
+    - "**Short answer:** TedsWoodworking is the simplest way to get lots of plans with cut lists in one place, for one payment."
+    - "**Free plan sites** (Ana White, Kreg) are enough for a few beginner furniture builds."
+    - "**Single paid plans** suit one piece you want done right; **magazine memberships** teach technique."
+    - "**Good fit for Teds:** you build regularly and want a steady stream of project ideas."
+    - "**Not for:** your very first project. Start with a free plan."
 faqs:
   - question: "What is the best free alternative to TedsWoodworking?"
     answer: "For beginner furniture, free plan sites such as Ana White and Kreg's Buildsomething are popular starting points because their plans are written for common lumber and basic tools. Community sites like Instructables have a huge range but vary a lot in quality, so check each plan carefully."
@@ -24,7 +32,7 @@ faqs:
 
 TedsWoodworking is a large, one-time-purchase library of woodworking plans (see our full [TedsWoodworking review](../tedswoodworking-review/)). It isn't the only way to get good plans, and for some builders it isn't the best one. This guide compares the main alternatives so you can choose what fits the way you build.
 
-**How we compared them:** We haven't bought TedsWoodworking or every option below and built from them. This comparison is research-based: what each option offers, the official TedsWoodworking sales page (checked on 2026-12-14), and what makes a plan usable, which we cover in our project guides. The score above is for TedsWoodworking only; see [How We Compared Them](#how-we-compared-them) for why we don't score the alternatives.
+**How we compared them:** We haven't bought TedsWoodworking or every option below and built from them. This comparison is research-based: what each option offers, the official TedsWoodworking sales page (checked on 2026-12-14), and what makes a plan usable, which we cover in our project guides. The score further down is for TedsWoodworking only; see [How We Compared Them](#how-we-compared-them) for why we don't score the alternatives.
 
 ## Quick Comparison
 
@@ -87,6 +95,8 @@ Every project guide on this site explains the why behind each step, not just the
 - [Basic outdoor table](../build-a-basic-outdoor-table/)
 
 The trade-off is range: we cover a few dozen topics, not thousands of projects. Whichever source you use, our free, printable [Beginner Cut-List Template](../../cut-list-template/) helps you write out the parts and check a plan before you cut.
+
+<!-- scores -->
 
 ## When TedsWoodworking Still Makes Sense
 

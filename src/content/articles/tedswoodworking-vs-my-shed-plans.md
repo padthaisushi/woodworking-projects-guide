@@ -6,6 +6,14 @@ keywords: ["tedswoodworking vs my shed plans", "my shed plans vs tedswoodworking
 offerKey: "shedplans"
 category: "General Guides"
 image: "images/og/tedswoodworking-vs-my-shed-plans.png"
+offerBox:
+  title: "Our pick for a shed: My Shed Plans"
+  secondaryOfferKey: "primary"
+  quickTake:
+    - "**Building a shed?** My Shed Plans is the focused, lower-cost choice ($37), with a free sample plan to read first."
+    - "**Want furniture, storage and gifts too?** TedsWoodworking ($67) covers far more kinds of projects."
+    - "**Both:** one-time price, 60-day refund through ClickBank, and plan counts we can't verify."
+    - "**Not for either:** your very first build. Start with a small free project."
 faqs:
   - question: "Which is better for building a shed, TedsWoodworking or My Shed Plans?"
     answer: "For a shed alone, My Shed Plans is the more focused choice. The whole library is sheds and outbuildings in many sizes and roof styles, and you can download a free 8x12 sample plan first. TedsWoodworking has a sheds category too, but it's one section of a general library. If you're only building a shed, the focused library is the more direct fit."

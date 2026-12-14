@@ -26,6 +26,19 @@ const articles = defineCollection({
     reviewKey: z.string().optional(),
     // 結論ボックスに足す「別の選択肢が向く人」の1行（代替案記事用）
     verdictExtra: z.string().optional(),
+    // 冒頭オファーボックス（ミッション8）。あるときは冒頭の小さな CTA の代わりにボックスを出し、
+    // スコア（reviewKey）は本文の <!-- scores --> の位置に出す。
+    offerBox: z
+      .object({
+        title: z.string().optional(),
+        // 悩み→解決のフック（1行）
+        hook: z.string().optional(),
+        // 60秒要約（5点以内。向く人／向かない人を1行ずつ含める）
+        quickTake: z.array(z.string()).min(2).max(5),
+        // 比較記事などで2つ目のオファーを1行で出すとき
+        secondaryOfferKey: z.string().optional(),
+      })
+      .optional(),
     faqs: z.array(z.object({ question: z.string(), answer: z.string() })).optional(),
   }),
 });

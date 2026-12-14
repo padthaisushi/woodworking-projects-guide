@@ -1,0 +1,306 @@
+---
+// 記事冒頭の「オファーボックス」（ミッション8）。最初の画面で
+//   商品名 → 何が手に入るか3点 → 実価格（一回払い）→ 60日返金保証 → CTAボタン
+// が見えるようにする。スコアや注意点は本文の <!-- scores --> 位置（中盤）に出す。
+// 商品ごとの内容（3点・価格・保証・図解）は affiliate.ts の box、記事ごとの要約は frontmatter の offerBox から取る。
+// 3サイト共通のコンポーネント（中身はデータで切り替える）。変えるときは3サイトそろえること。
+import { getOffer, hoplinkWithTid } from "../config/affiliate";
+
+export interface Props {
+  offerKey: string;
+  articleId: string;
+  methodHref: string;
+  data: {
+    title?: string;
+    hook?: string;
+    quickTake: string[];
+    secondaryOfferKey?: string;
+  };
+}
+
+const { offerKey, articleId, methodHref, data } = Astro.props;
+const offer = getOffer(offerKey);
+const box = offer.box;
+if (!box) throw new Error(`offer ${offerKey} has no box data (needed by ${articleId})`);
+if (box.gets.length !== 3) throw new Error(`offer ${offerKey}: box.gets must have exactly 3 items`);
+if (data.quickTake.length > 5) throw new Error(`${articleId}: offerBox.quickTake must have 5 items or fewer`);
+
+const href = hoplinkWithTid(offer.url, "top", articleId);
+const clickName = `cta-top-${articleId}`;
+const second = data.secondaryOfferKey ? getOffer(data.secondaryOfferKey) : null;
+const secondHref = second ? hoplinkWithTid(second.url, "top", articleId) : "";
+const secondClick = data.secondaryOfferKey ? `cta-top-${data.secondaryOfferKey}-${articleId}` : "";
+const visual = box.visual;
+// 要約の箇条書きは **太字** だけ使える（それ以外の HTML はエスケープする）
+const boldOnly = (s: string) =>
+  s
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+---
+<section class="offer-box" aria-label={`${box.product}: what you get, price and guarantee`}>
+  {data.hook && <p class="ob-hook">{data.hook}</p>}
+  <p class="ob-title">{data.title ?? `What you get with ${box.product}`}</p>
+  <ul class="ob-gets">
+    {box.gets.map((g) => <li>{g}</li>)}
+  </ul>
+  <dl class="ob-terms">
+    <div><dt>Price</dt><dd><strong>{box.price}</strong></dd></div>
+    <div><dt>Guarantee</dt><dd><strong>{box.guarantee}</strong></dd></div>
+  </dl>
+  <a class="ob-cta" href={href} rel="nofollow sponsored noopener" target="_blank" data-goatcounter-click={clickName}>
+    {offer.ctaText} &rarr;
+  </a>
+  <p class="ob-note">
+    Price and guarantee checked {box.priceChecked} on {box.checkedWhere}. {box.priceNote && `${box.priceNote} `}{box.unusedNote}{" "}
+    <a href={methodHref}>How we review</a>
+  </p>
+  {
+    second && second.box && (
+      <p class="ob-second">
+        {second.box.altLead}{" "}
+        <a href={secondHref} rel="nofollow sponsored noopener" target="_blank" data-goatcounter-click={secondClick}>
+          {second.ctaText} ({second.box.priceShort}) &rarr;
+        </a>
+      </p>
+    )
+  }
+
+  {
+    visual && visual.type === "image" && (
+      <figure class="ob-figure">
+        <img src={`${import.meta.env.BASE_URL}${visual.src}`} alt={visual.alt} width={visual.width} height={visual.height} loading="eager" decoding="async" />
+        <figcaption>{visual.caption}</figcaption>
+      </figure>
+    )
+  }
+  {
+    visual && visual.type === "steps" && (
+      <figure class="ob-figure">
+        <p class="ob-diagram-title">{visual.title}</p>
+        <ol class="ob-steps">
+          {visual.steps.map((s) => (
+            <li>
+              <span class="ob-step-label">{s.label}</span>
+              <span class="ob-step-title">{s.title}</span>
+              <span class="ob-step-text">{s.text}</span>
+              {s.tag && <span class="ob-step-tag">{s.tag}</span>}
+            </li>
+          ))}
+        </ol>
+        <figcaption>{visual.caption}</figcaption>
+      </figure>
+    )
+  }
+
+  <div class="ob-quick">
+    <p class="ob-quick-title">The 60-second version</p>
+    <ul>
+      {data.quickTake.map((q) => <li set:html={boldOnly(q)} />)}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .offer-box {
+    border: 2px solid var(--color-accent);
+    border-radius: 12px;
+    background: var(--color-card-bg);
+    padding: 1rem 1.15rem 1.1rem;
+    margin: 1rem 0 1.5rem;
+  }
+  .ob-hook {
+    margin: 0 0 0.5rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--color-accent);
+  }
+  .ob-title {
+    margin: 0 0 0.4rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+  .ob-gets {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0.75rem;
+  }
+  .ob-gets li {
+    position: relative;
+    padding-left: 1.6rem;
+    margin: 0.35rem 0;
+  }
+  .ob-gets li::before {
+    content: "✓";
+    position: absolute;
+    left: 0.1rem;
+    top: 0;
+    font-weight: 700;
+    color: var(--color-accent);
+  }
+  .ob-terms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.5rem;
+    margin: 0 0 0.85rem;
+    font-size: 0.95rem;
+  }
+  .ob-terms div {
+    display: flex;
+    gap: 0.4rem;
+  }
+  .ob-terms dt {
+    color: var(--color-muted);
+  }
+  .ob-terms dt::after {
+    content: ":";
+  }
+  .ob-terms dd {
+    margin: 0;
+  }
+  .ob-cta {
+    display: block;
+    text-align: center;
+    background: var(--color-accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.08rem;
+    padding: 0.9rem 1.25rem;
+    border-radius: 8px;
+  }
+  .ob-cta:hover {
+    opacity: 0.92;
+  }
+  .ob-note {
+    margin: 0.5rem 0 0;
+    font-size: 0.78rem;
+    color: var(--color-muted);
+  }
+  .ob-note a {
+    color: var(--color-muted);
+  }
+  .ob-second {
+    margin: 0.6rem 0 0;
+    font-size: 0.9rem;
+  }
+  .ob-second a {
+    font-weight: 600;
+  }
+  .ob-figure {
+    margin: 1rem 0 0;
+  }
+  .ob-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid var(--color-border);
+  }
+  .ob-figure figcaption {
+    font-size: 0.78rem;
+    color: var(--color-muted);
+    margin-top: 0.35rem;
+  }
+  .ob-diagram-title {
+    margin: 0 0 0.5rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+  .ob-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.5rem;
+  }
+  .ob-steps li {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-top: 4px solid var(--color-accent);
+    border-radius: 6px;
+    padding: 0.5rem 0.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    font-size: 0.85rem;
+    line-height: 1.35;
+  }
+  .ob-step-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-accent);
+  }
+  .ob-step-title {
+    font-weight: 700;
+  }
+  .ob-step-text {
+    color: var(--color-muted);
+  }
+  .ob-step-tag {
+    align-self: flex-start;
+    margin-top: 0.2rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: var(--color-accent);
+    color: #fff;
+    border-radius: 999px;
+    padding: 0.05rem 0.5rem;
+  }
+  .ob-quick {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px dashed var(--color-border);
+  }
+  .ob-quick-title {
+    margin: 0 0 0.3rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-muted);
+  }
+  .ob-quick ul {
+    margin: 0;
+    padding-left: 1.2rem;
+  }
+  .ob-quick li {
+    margin: 0.25rem 0;
+  }
+  /* スマホでは最初の画面に「3点・価格・保証・CTA」まで収める（390x844 で実測して調整） */
+  @media (max-width: 640px) {
+    .offer-box {
+      padding: 0.75rem 0.85rem 0.9rem;
+      margin-top: 0.6rem;
+    }
+    .ob-hook {
+      font-size: 0.95rem;
+      margin-bottom: 0.3rem;
+    }
+    .ob-title {
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+    .ob-gets {
+      font-size: 0.93rem;
+      line-height: 1.4;
+      margin-bottom: 0.5rem;
+    }
+    .ob-gets li {
+      margin: 0.2rem 0;
+    }
+    .ob-terms {
+      font-size: 0.9rem;
+      margin-bottom: 0.6rem;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+    .ob-cta {
+      padding: 0.8rem 1rem;
+    }
+  }
+</style>

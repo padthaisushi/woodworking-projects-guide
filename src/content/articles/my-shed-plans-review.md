@@ -8,6 +8,13 @@ offerKey: "shedplans"
 category: "General Guides"
 image: "images/og/my-shed-plans-review.png"
 reviewKey: "shedplans"
+offerBox:
+  quickTake:
+    - "**What it is:** a shed-only plan library (sold as RyanShedPlans), with a free 30-page sample you can read before you buy."
+    - "**Best part:** the sample has a full materials list with fasteners, plus clear framing drawings (see above)."
+    - "**Good fit:** you've decided to build a shed and can read a framing drawing, or want to learn."
+    - "**Not for:** furniture projects, or anyone hoping a plan replaces a local permit check."
+    - "**Tip:** download the free sample first, then use the 60-day window to open the plan for your own shed."
 faqs:
   - question: "Is My Shed Plans legit?"
     answer: "It's a real digital product sold through ClickBank, a long-running marketplace for downloadable products, and the sales page offers a free 8x12 sample plan you can download before you buy. When we checked on 2026-12-14, the checkout page showed a one-time price of $37 and ClickBank's 60-day return policy. Claims like the exact plan count and that one person designed every plan can't be checked from outside, so judge it by the sample and by the plans you actually open."
@@ -53,23 +60,6 @@ The sales page links to a free 8x12 gable-roof storage shed plan. It's a 30-page
 - **Cut sizes in the steps,** such as joists at 93", studs at 92-5/8", and door jambs to exact lengths. The steps also include sensible checks: measure the diagonals to square the floor frame, and install joists crown-up.
 - **A logical order:** foundation and floor, walls, roof framing, overhangs, roofing, soffits and siding, doors, windows and trim, then the ramp.
 
-**What needs checking:**
-
-- **Rafter spacing doesn't match.** The roof-framing step says to lay out the rafters at 16" on center. The building section drawing says 24" on center. The rafter count in the materials list also fits 24" spacing, not 16".
-- **Door frame stock differs.** The materials list gives the door frame as 3/4" x 4-1/4". The door step says 3/4" x 4-1/2".
-- **One fastener is missing from the list.** The fascia and window steps call for 6d galvanized finish nails, which don't appear in the fastener list.
-- **No step photos.** The sales page talks about color photos and 3D CAD images. The sample has none; it uses colored 2D drawings, which are perfectly usable but not what the page describes.
-
-None of these issues would stop a careful builder. They're exactly why you should **read the whole plan and check the text against the drawings before you buy lumber**. The sample's own cover says the other plans go into more detail. We can't confirm that without buying.
-
-## What to Be Skeptical Of
-
-- **"Build ANY shed in a weekend, even with zero experience."** That's the headline promise, and it's not realistic. Even the page's own FAQ says 3–5 days for complete beginners. Foundations, raising walls and roofing take time, help and care. Plan on several weekends.
-- **The plan count and authorship.** The page says all 12,000 plans were designed by Ryan himself, and its FAQ says they were drafted with help from craftsmen and architects. We can't verify either claim or the count, so don't buy on the strength of them.
-- **Three different "full" prices.** The page says the plans will cost $297 if the price rises. It also shows a $97 "retail" price next to the $37 offer, and says the introductory price could end "at any time without warning." The price that matters is the one on the checkout page.
-- **Testimonials and cost claims.** The page is full of buyer stories and savings figures (such as a 10x8 shed costing about $900 to build). We can't check any of them, so we don't repeat them as fact. Lumber prices vary by region and change over time.
-- **Upsells at checkout.** The checkout page offered optional add-ons: a foundations and roofing guide, a tiny homes book, and a tools guide. They're extras. Check the order total before you pay.
-
 ## Who It's For (and Who Should Skip It)
 
 **A good fit if you:**
@@ -95,6 +85,27 @@ When we checked on 2026-12-14, the **checkout page showed $37.00** for "12,000 S
 The sales page offers a **60-day money-back guarantee**. The checkout page states ClickBank's policy of allowing a return or replacement within 60 days of purchase. Your bank statement would show the charge as "CLKBANK*ShedPlans."
 
 Sales page offers change, so confirm the price and terms at checkout. If you buy, note the date. Open the plans for the shed you actually want during the first couple of weeks, so you can decide about a refund in good time.
+
+<!-- scores -->
+
+## What Needs Checking in the Sample
+
+Reading the sample closely also turned up a few things to check:
+
+- **Rafter spacing doesn't match.** The roof-framing step says to lay out the rafters at 16" on center. The building section drawing says 24" on center. The rafter count in the materials list also fits 24" spacing, not 16".
+- **Door frame stock differs.** The materials list gives the door frame as 3/4" x 4-1/4". The door step says 3/4" x 4-1/2".
+- **One fastener is missing from the list.** The fascia and window steps call for 6d galvanized finish nails, which don't appear in the fastener list.
+- **No step photos.** The sales page talks about color photos and 3D CAD images. The sample has none; it uses colored 2D drawings, which are perfectly usable but not what the page describes.
+
+None of these issues would stop a careful builder. They're exactly why you should **read the whole plan and check the text against the drawings before you buy lumber**. The sample's own cover says the other plans go into more detail. We can't confirm that without buying.
+
+## What to Be Skeptical Of
+
+- **"Build ANY shed in a weekend, even with zero experience."** That's the headline promise, and it's not realistic. Even the page's own FAQ says 3–5 days for complete beginners. Foundations, raising walls and roofing take time, help and care. Plan on several weekends.
+- **The plan count and authorship.** The page says all 12,000 plans were designed by Ryan himself, and its FAQ says they were drafted with help from craftsmen and architects. We can't verify either claim or the count, so don't buy on the strength of them.
+- **Three different "full" prices.** The page says the plans will cost $297 if the price rises. It also shows a $97 "retail" price next to the $37 offer, and says the introductory price could end "at any time without warning." The price that matters is the one on the checkout page.
+- **Testimonials and cost claims.** The page is full of buyer stories and savings figures (such as a 10x8 shed costing about $900 to build). We can't check any of them, so we don't repeat them as fact. Lumber prices vary by region and change over time.
+- **Upsells at checkout.** The checkout page offered optional add-ons: a foundations and roofing guide, a tiny homes book, and a tools guide. They're extras. Check the order total before you pay.
 
 ## How It Compares
 

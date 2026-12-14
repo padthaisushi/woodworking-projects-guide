@@ -7,6 +7,7 @@ import Disclosure from "../../components/Disclosure.astro";
 import AffiliateCTA from "../../components/AffiliateCTA.astro";
 import ReviewSummary from "../../components/ReviewSummary.astro";
 import ReviewScores from "../../components/ReviewScores.astro";
+import OfferBox from "../../components/OfferBox.astro";
 import { categorySlug } from "../../lib/categories";
 import { buildRelatedMap } from "../../lib/related";
 import { getOffer, hoplinkWithTid } from "../../config/affiliate";
@@ -22,16 +23,7 @@ export async function getStaticPaths() {
 const { article } = Astro.props;
 const { Content, headings } = await render(article);
 const reviewKey = article.data.reviewKey;
-// レビュー記事は、テンプレートが出すスコア・良い点/物足りない点の見出しも目次に入れる
-const toc = [
-  ...(reviewKey
-    ? [
-        { slug: "our-score", text: "Our Score" },
-        { slug: "pros-and-cons", text: "Pros and Cons at a Glance" },
-      ]
-    : []),
-  ...headings.filter((h) => h.depth === 2),
-];
+const offerBox = article.data.offerBox;
 
 const allArticles = await getCollection("articles");
 const related = buildRelatedMap(allArticles).get(article.id) ?? [];
@@ -69,6 +61,28 @@ if (CTA_MARKER.test(renderedHtml)) {
   throw new Error(`<!-- cta --> marker in ${article.id} did not survive Markdown rendering`);
 }
 
+// ミッション8: スコア（結論ボックス・スコア内訳・良い点/物足りない点）は冒頭ではなく、本文の <!-- scores --> の位置に出す。
+// 冒頭の主役は OfferBox（何が手に入るか・価格・保証・CTA）。スコアは削除せず中盤へ移しただけ。
+const SCORES_MARKER = /<!--\s*scores\s*-->/;
+let bodyBefore: string | null = null;
+let bodyAfter: string | null = null;
+if (reviewKey) {
+  const html = bodyHtml ?? renderedHtml;
+  const parts = html.split(SCORES_MARKER);
+  if (parts.length !== 2) throw new Error(`${article.id} has reviewKey but needs exactly one <!-- scores --> marker`);
+  [bodyBefore, bodyAfter] = parts;
+}
+// 目次: スコアの見出しは、本文中でスコアが出る位置に合わせて入れる
+const h2s = headings.filter((h) => h.depth === 2);
+const scoreToc = [
+  { slug: "our-score", text: "Our Score" },
+  { slug: "pros-and-cons", text: "Pros and Cons at a Glance" },
+];
+const beforeIds = new Set([...(bodyBefore ?? "").matchAll(/<h2 id="([^"]+)"/g)].map((m) => m[1]));
+const toc = reviewKey
+  ? [...h2s.filter((h) => beforeIds.has(h.slug)), ...scoreToc, ...h2s.filter((h) => !beforeIds.has(h.slug))]
+  : h2s;
+
 const canonicalURL = new URL(`${base}articles/${article.id}/`, Astro.site);
 const siteHome = new URL(base, Astro.site);
 const categoryURL = `${base}category/${catSlug}/`;
@@ -83,7 +97,7 @@ const articleSchema = {
   datePublished: article.data.publishDate.toISOString(),
   ...(updated ? { dateModified: updated.toISOString() } : {}),
   author: { "@type": "Organization", name: AUTHOR, url: new URL(aboutURL, Astro.site).toString() },
-  publisher: { "@type": "Organization", name: "Sawdust & Plans" },
+  publisher: { "@type": "Organization", name: SITE_NAME },
   mainEntityOfPage: canonicalURL.toString(),
   ...(ogImage ? { image: new URL(ogImage, Astro.site).toString() } : {}),
 };
@@ -115,12 +129,12 @@ const faqSchema =
 <BaseLayout title={article.data.title} description={article.data.description} image={ogImage}>
   <Header />
   <main>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <nav class:list={["breadcrumbs", { "hide-on-mobile": offerBox }]} aria-label="Breadcrumb">
       <a href={base}>Home</a> <span>/</span>
       <a href={categoryURL}>{article.data.category}</a> <span>/</span>
       <span aria-current="page">{article.data.title}</span>
     </nav>
-    <article>
+    <article class:list={[{ "has-offer-box": offerBox }]}>
       <a href={categoryURL} class={`badge badge--${catSlug}`}>{article.data.category}</a>
       <h1>{article.data.title}</h1>
       <p class="meta">
@@ -128,9 +142,20 @@ const faqSchema =
         {updated ? <>Updated <time datetime={updated.toISOString().slice(0, 10)}>{fmtDate(updated)}</time></> : <time datetime={article.data.publishDate.toISOString().slice(0, 10)}>{fmtDate(article.data.publishDate)}</time>}
         {" "}&middot; {readingMinutes} min read &middot; <a href={methodURL}>How we review</a>
       </p>
-      <Disclosure />
-      {reviewKey && <ReviewSummary reviewKey={reviewKey} extra={article.data.verdictExtra} />}
-      <AffiliateCTA offerKey={article.data.offerKey} placement="top" articleId={article.id} />
+      {
+        offerBox ? (
+          <>
+            <Disclosure compact />
+            <OfferBox offerKey={article.data.offerKey} articleId={article.id} methodHref={methodURL} data={offerBox} />
+          </>
+        ) : (
+          <>
+            <Disclosure />
+            {reviewKey && <ReviewSummary reviewKey={reviewKey} extra={article.data.verdictExtra} />}
+            <AffiliateCTA offerKey={article.data.offerKey} placement="top" articleId={article.id} />
+          </>
+        )
+      }
 
       {
         toc.length > 2 && (
@@ -147,11 +172,22 @@ const faqSchema =
         )
       }
 
-      {reviewKey && <ReviewScores reviewKey={reviewKey} methodHref={methodURL} />}
-
-      <div class="content">
-        {bodyHtml !== null ? <Fragment set:html={bodyHtml} /> : <Content />}
-      </div>
+      {
+        reviewKey && bodyBefore !== null && bodyAfter !== null ? (
+          <>
+            <div class="content">
+              <Fragment set:html={bodyBefore} />
+            </div>
+            <ReviewSummary reviewKey={reviewKey} extra={article.data.verdictExtra} />
+            <ReviewScores reviewKey={reviewKey} methodHref={methodURL} />
+            <div class="content">
+              <Fragment set:html={bodyAfter} />
+            </div>
+          </>
+        ) : (
+          <div class="content">{bodyHtml !== null ? <Fragment set:html={bodyHtml} /> : <Content />}</div>
+        )
+      }
 
       {
         faqs.length > 0 && (
@@ -246,6 +282,22 @@ const faqSchema =
   }
   .meta a {
     color: var(--color-muted);
+  }
+  /* オファーボックスのある記事は、スマホの最初の画面に CTA まで収めるため冒頭を詰める。
+     パンくずは画面に出さないだけで、構造化データ（BreadcrumbList）は残す。 */
+  @media (max-width: 640px) {
+    .breadcrumbs.hide-on-mobile,
+    .has-offer-box > .badge {
+      display: none;
+    }
+    .has-offer-box h1 {
+      font-size: 1.45rem;
+      margin: 0;
+    }
+    .has-offer-box .meta {
+      font-size: 0.78rem;
+      margin-top: 0.2rem;
+    }
   }
   /* 本文中の <!-- cta --> を置き換えた中盤の CTA */
   .content :global(.cta-middle) {
