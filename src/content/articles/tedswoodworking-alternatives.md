@@ -108,6 +108,7 @@ If you'd rather get one heirloom piece perfect, a single paid plan is usually a 
 - **You want to learn technique, not just get measurements.** A magazine membership or our technique guides teach the how and why.
 - **Big collections overwhelm you.** If you tend to browse more than you build, a short list of free plans keeps you focused.
 - **You haven't finished a project yet.** Start with a free plan or one of our guides, then decide whether you want a larger library.
+- **You're mainly planning a shed.** A shed-only library gives you more sizes and roof styles to compare. Our [TedsWoodworking vs My Shed Plans](../tedswoodworking-vs-my-shed-plans/) comparison covers that choice.
 
 ## How to Choose
 
@@ -121,6 +122,6 @@ If you'd rather get one heirloom piece perfect, a single paid plan is usually a 
 - **What we checked:** The TedsWoodworking sales page through its direct address (not an affiliate link) on 2026-12-14, for the price, guarantee, and contents. For the other options, we describe what kind of plans each one offers and how it's usually paid for.
 - **Why there are no prices or scores for the alternatives:** Plan prices and memberships change often, and we didn't check each one on the same day. Rather than print numbers we can't stand behind, we show the cost type (free, per plan, subscription).
 - **What we didn't do:** We haven't built from every source listed here, and we don't report results we haven't seen.
-- **What we earn:** We only earn a commission from TedsWoodworking. That's why we list the cases where an alternative is the better choice.
+- **What we earn:** Of the options in the table, we only earn a commission from TedsWoodworking. (We also earn from My Shed Plans, which we cover in a separate review and comparison.) That's why we list the cases where an alternative is the better choice.
 
 Our [How We Review](../../how-we-review/) page explains the same rules for every review on this site.

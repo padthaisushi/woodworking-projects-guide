@@ -50,4 +50,4 @@ Wear safety glasses and hearing protection when cutting, and a dust mask when cu
 
 ## Building Toward More Advanced Outdoor Furniture
 
-Once this build is solid, benches, planters, and larger outdoor sets use many of the same principles at different scales. A structured woodworking plans library typically includes a full outdoor furniture set with matching joinery and finish specifications. Our [TedsWoodworking review](../tedswoodworking-review/) covers one such library, pros and cons included.
+Once this build is solid, benches, planters, and larger outdoor sets use many of the same principles at different scales. The biggest step up is a garden shed: our [How to Build a Shed overview](../how-to-build-a-shed/) walks through the foundation, framing, and roof. A structured woodworking plans library typically includes a full outdoor furniture set with matching joinery and finish specifications. Our [TedsWoodworking review](../tedswoodworking-review/) covers one such library, pros and cons included.

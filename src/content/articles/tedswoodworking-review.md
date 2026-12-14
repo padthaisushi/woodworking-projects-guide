@@ -44,7 +44,7 @@ It's a digital library of woodworking plans by Ted McGrath, sold through ClickBa
 
 ## What It Does Well
 
-- **Sheer range of ideas.** If you're the kind of builder who browses for the next project, a library this size covers almost everything, from [small gifts](../2x4-scrap-bookends/) to sheds.
+- **Sheer range of ideas.** If you're the kind of builder who browses for the next project, a library this size covers almost everything, from [small gifts](../2x4-scrap-bookends/) to sheds. (If a shed is the main project you have in mind, see how it compares with a shed-only library in [TedsWoodworking vs My Shed Plans](../tedswoodworking-vs-my-shed-plans/).)
 - **Cut lists and materials lists.** A plan with a cut list saves real time and lumber. Working one out yourself is one of the main places beginners make expensive mistakes.
 - **Difficulty filter.** Being able to sort by beginner, intermediate, and advanced is useful, especially if you're still working through [easy beginner projects](../easy-woodworking-projects-for-beginners/).
 - **One-time price.** At the time we checked, the offer was a single payment for lifetime access rather than a subscription. If you build even a few projects a year that you'd otherwise buy individual plans for, the math can work out.
