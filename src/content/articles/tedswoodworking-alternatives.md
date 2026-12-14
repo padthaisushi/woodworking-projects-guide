@@ -15,6 +15,8 @@ faqs:
     answer: "If you have one specific project in mind, a single well-designed plan is often the better buy. If you build many different small and medium projects and like having lots of ideas, a large collection can be better value."
   - question: "Can I design my own woodworking plans?"
     answer: "Yes. Many woodworkers sketch a project on graph paper or in free 3D software, then work out a cut list from the drawing. It's easiest after you've built a few projects from plans and understand how parts fit together."
+  - question: "Is TedsWoodworking cheaper than buying single plans?"
+    answer: "It depends on how many projects you build. When we checked the sales page on 2026-12-14, TedsWoodworking offered lifetime access for a one-time $67 with a 60-day money-back guarantee. If you'd otherwise buy several individual plans, a library can cost less overall. If you only want one or two specific projects, single plans or free plans are usually cheaper."
 ---
 
 TedsWoodworking is a large, one-time-purchase library of woodworking plans (see our full [TedsWoodworking review](../tedswoodworking-review/)). It isn't the only way to get good plans, and for some builders it isn't the best one. This guide compares the main alternatives so you can choose what fits the way you build.
@@ -90,6 +92,13 @@ A big library like TedsWoodworking is worth considering if:
 - You're comfortable checking a plan's measurements before you cut
 
 If you'd rather get one heirloom piece perfect, a single paid plan is usually a better fit. If you're just starting out, free plans and our guides will carry you a long way.
+
+## When an Alternative Is the Better Choice
+
+- **You have one specific piece in mind.** A single, carefully drawn paid plan is usually the better buy.
+- **You want to learn technique, not just get measurements.** A magazine membership or our technique guides teach the how and why.
+- **Big collections overwhelm you.** If you tend to browse more than you build, a short list of free plans keeps you focused.
+- **You haven't finished a project yet.** Start with a free plan or one of our guides, then decide whether you want a larger library.
 
 ## How to Choose
 

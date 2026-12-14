@@ -39,6 +39,46 @@ Choosing the right wood makes a bigger difference than most beginners expect —
 2. **Consider your finishing plan.** Pine can blotch unevenly with some stains; poplar's tighter grain often takes stain more evenly. See [how to finish wood](../how-to-finish-wood/) for test-board tips.
 3. **Factor in tool capability.** Softer woods are more forgiving if you're still building confidence with your saw and drill.
 
+## Quick Comparison
+
+| Wood | Ease of working | Paint | Stain | Outdoors | Good first uses |
+|---|---|---|---|---|---|
+| Pine | Very easy, but dents easily | Good | Can blotch; use a conditioner | Not without treatment | Shelves, boxes, practice builds |
+| Poplar | Easy | Excellent | Fair; greenish streaks can show | No | Painted furniture, trim |
+| Cedar | Easy | Fair | Good | Yes (rot-resistant) | Planters, birdhouses, outdoor pieces |
+| Basswood | Very easy | Good | Fair | No | Carving, small detail work |
+| Oak / maple | Harder to cut and sand | Good | Good (oak) / tricky (maple) | No (most types) | Later projects once you're confident |
+
+These are general tendencies. Boards vary, so test your finish on a scrap from the same board.
+
+## Understanding Lumber Sizes
+
+Boards are sold by "nominal" size, which is larger than the actual size. This catches out almost every beginner:
+
+- A **1x4** is about 3/4" x 3-1/2"
+- A **1x6** is about 3/4" x 5-1/2"
+- A **2x4** is about 1-1/2" x 3-1/2"
+
+Always plan and measure with the actual size. A good plan's cut list will already use actual dimensions.
+
+## How to Pick Good Boards at the Store
+
+The same species can be a pleasure or a headache depending on the board. Take a few minutes to choose:
+
+1. **Sight down each edge.** Hold the board at eye level and look along its length for bowing, a sideways curve, or a twist.
+2. **Check the face for cupping**, where the board curves across its width.
+3. **Look at the ends** for cracks (called checks or splits), and avoid boards where they run far into the board.
+4. **Avoid big or loose knots** near the places you'll cut joints or drive screws.
+5. **Buy a little extra.** A spare board covers a miscut and lets you test your finish.
+
+## Plywood and MDF
+
+Not every project needs solid wood. **Plywood** is stable and comes in large sheets, so it works well for cabinet sides, shelves, and box bottoms. Its edges show layers, so cover them with edge banding or trim, or paint them. **MDF** is very smooth and cheap, which makes it good for painted pieces. However, it's heavy, it swells if it gets wet, and the dust is very fine, so wear a dust mask and use it indoors only.
+
+## Storing Wood Before You Build
+
+As the FAQ mentions, let boards sit indoors for a while before cutting so they can adjust to your space. Stack them flat on a level surface, with thin strips of scrap between layers so air can reach every side. Boards leaned against a wall for weeks can bend.
+
 ## Common Mistakes
 
 - Choosing a hardwood for a first project because it "looks nicer," then getting frustrated with how much harder it is to cut and sand.
@@ -47,4 +87,4 @@ Choosing the right wood makes a bigger difference than most beginners expect —
 
 ## Building Wood Knowledge Over Time
 
-Wood selection is one of those skills that improves with hands-on experience across a few different projects. A structured woodworking plans library often specifies the exact recommended wood for each build, which is a fast way to build intuition for what works where.
+Wood selection is one of those skills that improves with hands-on experience across a few different projects. A structured woodworking plans library often specifies the exact recommended wood for each build, which is a fast way to build intuition for what works where. Our [TedsWoodworking review](../tedswoodworking-review/) takes an honest look at one large plan library.

@@ -44,4 +44,4 @@ You don't need advanced joinery to build strong, good-looking projects — a han
 
 ## Building Joinery Skills Progressively
 
-Start with butt and pocket-hole joints, then work toward rabbets, dadoes, and miters as your comfort with measuring and cutting grows. A structured woodworking plans library typically sequences projects by joinery difficulty, making it easier to build these skills in a logical order.
+Start with butt and pocket-hole joints, then work toward rabbets, dadoes, and miters as your comfort with measuring and cutting grows. A structured woodworking plans library typically sequences projects by joinery difficulty, making it easier to build these skills in a logical order. Our [TedsWoodworking review](../tedswoodworking-review/) looks at one large library that lets you filter plans by difficulty.

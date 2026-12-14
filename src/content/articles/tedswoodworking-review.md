@@ -78,6 +78,18 @@ When we checked in December 2026, the sales page offered **lifetime access for a
 
 Sales page offers change, so confirm the price and terms at checkout. If you buy, note the date and open several plans you'd really build during the first couple of weeks, so you can make a refund decision in good time.
 
+## How It Compares to Other Plan Sources
+
+| Option | Cost | Consistency | Best for |
+|---|---|---|---|
+| TedsWoodworking | One-time fee ($67 when checked on 2026-12-14) | Varies across a very large library | Lots of project ideas with drawings and cut lists in one place |
+| Free plan sites (Ana White, Kreg's Buildsomething) | Free | Fairly consistent within each site | Beginner furniture from common lumber |
+| Single paid plans (magazine plan stores, independent designers) | Per plan | Usually high | One specific piece you want to get right |
+| Magazine or membership sites | Subscription | High | Learning technique alongside plans |
+| Our free project guides | Free | Consistent, but fewer projects | Small, well-explained first builds |
+
+The main difference is range versus polish. A big library gives you many ideas for one price; a single paid plan or a membership tends to give you fewer, more carefully edited plans. Our [TedsWoodworking alternatives](../tedswoodworking-alternatives/) guide goes through each option in detail.
+
 ## How to Judge Any Plan Before You Cut
 
 Whether a plan comes from TedsWoodworking, a magazine, or a free website, check these before buying lumber:

@@ -34,6 +34,48 @@ Entrance hole size and box dimensions vary by bird species, so it's worth a quic
 5. **Attach the roof.** Angle it slightly for water runoff, and consider a small overhang to keep rain away from the entrance.
 6. **Skip painting the interior.** Leave the inside untreated — paints and stains can be harmful to birds; exterior-only finishing is safest.
 
+## Tools and Materials
+
+A basic birdhouse needs only a few tools:
+
+- **Wood:** One untreated cedar or pine board, about 3/4 inch thick (a 1x6 is 3/4" x 5-1/2" actual size). For a small box, a single board around 5 to 6 feet long is usually enough. Check your cut list before you buy.
+- **Fasteners:** Exterior-rated screws or galvanized nails, and an exterior wood glue if you're gluing joints.
+- **Tools:** A handsaw or circular saw, a drill with a spade bit or hole saw for the entrance, a smaller bit for drainage and pilot holes, a square, clamps, and sandpaper.
+- **Safety:** Safety glasses, plus a dust mask if you're cutting cedar, which can irritate some people.
+
+## Laying Out the Panels
+
+Mark every part on the board before you cut anything. It's easier to spot a mistake in pencil than in sawdust.
+
+1. **Mark the floor first**, sized to fit inside the walls. The floor is usually narrower than the board, so you'll trim it to width.
+2. **Mark the two side panels** with a sloped top edge to match the roof angle. Cut both from the same layout line so they match.
+3. **Mark the front and back.** The back is often taller than the front, which gives the roof its slope, and extending it can give you a strip for mounting.
+4. **Label each part** with a pencil ("L side," "front") so they don't get mixed up during assembly.
+
+Our guide to [measuring and marking wood](../how-to-measure-and-mark-wood/) explains how to keep these lines accurate.
+
+## Details That Keep a Birdhouse Dry
+
+- **Recess the floor** about 1/4 inch up inside the walls. Rain running down the sides then drips off the bottom edge instead of soaking into the floor.
+- **Clip the floor corners.** Cutting a small triangle off each corner of the floor leaves drainage gaps in addition to the drilled holes.
+- **Leave a gap at the top** of the side panels, just under the roof, for airflow.
+- **Overhang the roof at the front** so rain doesn't run straight into the entrance hole.
+
+## Making It Easy to Open
+
+You'll want to clean the box after each nesting season, as the FAQ explains. Two common designs work well for beginners:
+
+- **A pivoting side panel.** Fix one side with a single screw or nail on each edge near the top, so it can swing outward. Hold it closed at the bottom with a screw or a hook-and-eye that you can undo.
+- **A hinged roof.** Attach the roof with an exterior hinge on one edge and add a latch on the other. Without a latch, a raccoon may be able to lift it.
+
+## Drilling a Clean Entrance Hole
+
+Clamp the front panel to a scrap board before drilling. The scrap backs up the wood so the bit doesn't splinter the far side as it breaks through. Drill slowly, let the bit do the work, and sand the edges of the hole smooth.
+
+## Mounting and Placement
+
+As the FAQ notes, a pole with a predator guard is generally safer than a tree. Mounting height and spacing vary by species, so check the same species guide you used for the entrance size. Many guides suggest facing the entrance away from the strongest winds and harsh afternoon sun, and keeping the box away from busy bird feeders.
+
 ## Common Mistakes
 
 - Making the entrance hole too large, which invites predators or competing species.
