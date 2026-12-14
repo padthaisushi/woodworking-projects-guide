@@ -66,4 +66,4 @@ Wood expands and contracts with humidity; tight, glued-solid designs (especially
 
 ## Learning From These Mistakes Faster
 
-Every one of these mistakes is common, fixable, and part of a normal learning curve. A structured woodworking plans library — with tested measurements, joinery, and finishing notes built into each project — helps you skip a lot of this trial and error entirely.
+Every one of these mistakes is common, fixable, and part of a normal learning curve. A structured woodworking plans library — with tested measurements, joinery, and finishing notes built into each project — helps you skip a lot of this trial and error. Our [TedsWoodworking review](../tedswoodworking-review/) explains what to check in any plan before you cut.

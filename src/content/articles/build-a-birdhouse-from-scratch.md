@@ -45,4 +45,4 @@ Entrance hole size and box dimensions vary by bird species, so it's worth a quic
 
 Wear safety glasses when drilling the entrance hole, and clamp small panels firmly rather than holding them by hand. If you have leftover cedar, a [cedar fence picket planter box](../cedar-fence-picket-planter-box/) is a good next outdoor build.
 
-Birdhouses are a low-stakes way to practice angled roof cuts and small-scale assembly. If you want more birdhouse and outdoor project variations with exact measurements, a structured woodworking plans library can save you the guesswork on species-specific dimensions.
+Birdhouses are a low-stakes way to practice angled roof cuts and small-scale assembly. If you want more birdhouse and outdoor project variations with exact measurements, a structured woodworking plans library can save you the guesswork on species-specific dimensions. See our [TedsWoodworking review](../tedswoodworking-review/) for an honest look at one large plan library.

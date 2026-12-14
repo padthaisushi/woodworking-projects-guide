@@ -47,4 +47,4 @@ It's easy to overspend on tools before you know what you actually need. Here's a
 
 ## Building Your Toolkit Around Real Projects
 
-The fastest way to figure out what tools you actually need is working through a few real, guided projects. A structured woodworking plans library will typically list the exact tools required for each build, so you invest only in what you'll use.
+The fastest way to figure out what tools you actually need is working through a few real, guided projects. A structured woodworking plans library will typically list the exact tools required for each build, so you invest only in what you'll use. Our [TedsWoodworking alternatives](../tedswoodworking-alternatives/) guide compares free and paid places to find plans.

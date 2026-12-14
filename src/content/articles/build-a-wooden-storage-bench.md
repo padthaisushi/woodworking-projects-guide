@@ -45,4 +45,4 @@ A storage bench combines two useful functions — seating and hidden storage —
 
 ## Where to Go From Here
 
-Once this build feels comfortable, adding a padded cushion top, interior dividers, or a face-frame front are natural next steps. A structured woodworking plans library often includes bench variations with exact joinery and hardware specifications to guide those upgrades.
+Once this build feels comfortable, adding a padded cushion top, interior dividers, or a face-frame front are natural next steps. A structured woodworking plans library often includes bench variations with exact joinery and hardware specifications to guide those upgrades. See our [TedsWoodworking review](../tedswoodworking-review/) for an honest look at one option.

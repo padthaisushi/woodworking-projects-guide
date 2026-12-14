@@ -47,4 +47,4 @@ Starting with small, achievable projects builds real skill and confidence faster
 
 ## Building a Real Skill Progression
 
-Working through a handful of small projects like this builds the exact skills you'll need for bigger furniture and storage builds later. A structured woodworking plans library can give you a clear, tested project order instead of guessing what to try next.
+Working through a handful of small projects like this builds the exact skills you'll need for bigger furniture and storage builds later. A structured woodworking plans library can give you a clear project order instead of guessing what to try next. Our [TedsWoodworking review](../tedswoodworking-review/) looks at one large library, and our [TedsWoodworking alternatives](../tedswoodworking-alternatives/) guide compares free and paid plan sources.
