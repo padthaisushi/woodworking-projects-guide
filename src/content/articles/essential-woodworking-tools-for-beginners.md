@@ -2,6 +2,7 @@
 title: "Essential Woodworking Tools for Beginners (What You Actually Need)"
 description: "A no-nonsense list of the woodworking tools beginners actually need to start building, without overspending."
 publishDate: 2026-08-09
+updatedDate: 2026-12-15
 keywords: ["essential woodworking tools for beginners", "woodworking tools beginner should buy", "beginner woodworking toolkit"]
 offerKey: "primary"
 category: "Tools & Materials"
@@ -38,6 +39,40 @@ It's easy to overspend on tools before you know what you actually need. Here's a
 1. **Buy based on your next project, not a hypothetical future one.** Add tools as specific projects require them rather than stocking up all at once.
 2. **Prioritize accuracy tools first.** A good square and measuring tape prevent more frustration than any power tool will fix.
 3. **Consider quality over quantity for cutting tools.** A single good saw blade or chisel set outperforms a cheap multi-piece kit.
+
+## Choosing a Tape Measure and Square
+
+A 16- or 25-foot tape measure covers almost every beginner project. Look for one with clear markings you can read easily, and a hook at the end that slides slightly; that movement is deliberate, so inside and outside measurements both come out right. Use the same tape for a whole project, because two tapes can disagree by a small amount.
+
+A combination square does more than check corners. You can use it to mark lines across a board, measure depth, and set a consistent distance from an edge. A small speed square is also handy for marking quick crosscuts and guiding a circular saw. Our [measuring and marking guide](../how-to-measure-and-mark-wood/) shows how to use both.
+
+## Corded or Cordless Drill?
+
+A cordless drill/driver is the most useful single power tool for most beginners. It goes anywhere, works for both drilling and driving screws, and is easy to handle. If you buy one, a second battery saves a lot of waiting.
+
+A corded drill is often cheaper and never runs out of charge, which suits occasional use near an outlet. Either works for beginner projects. What matters more is a basic set of drill bits, a countersink bit, and a few driver bits that fit your screws well. Our guide on [screwing into wood without splitting](../screw-into-wood-without-splitting/) explains why pilot holes matter.
+
+## Which Saw to Buy First
+
+Choose your first saw by the projects you'll build:
+
+- **A hand saw** (a Japanese pull saw is easy to control) suits small projects, careful crosscuts, and quiet spaces.
+- **A jigsaw** cuts curves and straight lines in thinner boards, and is fairly easy to learn.
+- **A circular saw** makes fast, straight cuts in longer boards and sheet goods, especially with a straightedge guide.
+
+Many beginners start with a hand saw, then add a jigsaw or circular saw once their projects get bigger.
+
+## Safety Gear Belongs in the Starter Kit
+
+Safety gear isn't an extra. Count it as part of your first purchase: safety glasses, hearing protection for power tools, and a dust mask for sanding. A simple first-aid kit in the work area is also wise. Our [woodworking safety tips](../woodworking-safety-tips-for-beginners/) cover how to use each one.
+
+## A Starter Kit for Your First Project
+
+For a first project like a small box or shelf, this is usually enough: a tape measure, a combination square, a pencil, a hand saw or jigsaw, a drill/driver with bits, two clamps, wood glue, and sandpaper in 120 and 220 grit. Add safety glasses and a dust mask, and you're ready. Buy anything else when a specific project calls for it.
+
+## Buying Used Tools
+
+Secondhand hand tools can be a good value. Older hand saws, chisels and clamps are often well made and only need cleaning and sharpening. For power tools, check that the cord, switch and guards are in good condition, that the tool runs smoothly, and that any blades are sharp. Skip anything with a damaged guard or a cord that has been taped up.
 
 ## Common Mistakes
 

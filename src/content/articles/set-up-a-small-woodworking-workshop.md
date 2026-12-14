@@ -2,6 +2,7 @@
 title: "Small Woodworking Shop Setup: Garage, Shed, or Spare Room"
 description: "How to fit a workbench, tool storage, dust control, and safe power into a small garage, shed, spare room, or apartment corner without a big budget."
 publishDate: 2026-08-20
+updatedDate: 2026-12-15
 keywords: ["small woodworking workshop setup", "home woodworking shop ideas", "garage woodworking workshop for beginners", "small garage woodworking shop layout"]
 offerKey: "primary"
 category: "General Guides"
@@ -34,6 +35,37 @@ You don't need a large, dedicated shop to start woodworking seriously — a well
 2. **Use mobile bases for larger tools**, so equipment can be rolled aside when not in use.
 3. **Keep a dedicated "in progress" zone**, even if small, so partially finished projects don't have to be fully cleared away between sessions.
 4. **Plan for clamp storage separately** — clamps are used constantly and easy to lose track of if not given a dedicated spot.
+
+## Choosing Where to Work
+
+The best spot is one you can use often without much setup. Common options:
+
+- **A garage:** plenty of room and usually power, but it may be cold, damp or shared with a car. Mobile tools and fold-down benches help.
+- **A basement:** often stable in temperature, but watch for moisture, low light and dust spreading into the house.
+- **A spare room or apartment corner:** best suited to hand tools and small projects, with a drop cloth and a portable bench.
+- **A shed or outbuilding:** a dedicated space you can leave set up, if it has light and power.
+
+## Your Workbench
+
+A workbench doesn't need to be fancy. It needs to be solid enough not to rock when you saw or hammer, and flat enough to assemble parts square. Many people build a simple bench from 2x4s and plywood as one of their first projects.
+
+Height matters. A common guide is roughly the height of your wrist or the top of your hip when standing, so you can saw and plane without hunching. Add a vise or a way to clamp work to the top, and leave some space around the bench so you can walk around long boards.
+
+## Lighting and Power Layout
+
+Overhead lighting alone often leaves shadows on your work. Add a light near the bench, ideally one you can move, so you can see pencil lines and surface scratches clearly. Daylight-color bulbs make it easier to judge finishes.
+
+For power, plan outlets near where you'll actually use tools, and avoid long chains of extension cords. Use a heavy-duty cord when you need one, and don't run several high-draw tools on one circuit at once. If the space needs new outlets or circuits, have a licensed electrician do the work.
+
+## Dust Control on a Budget
+
+You don't need a full dust collection system to start. A shop vacuum attached to your sander, a box fan with a furnace filter taped to it, and sweeping up after each session go a long way. Wear a dust mask when sanding, and keep the door to the house closed. Sanding outdoors on a calm day is another simple option for big pieces. Our [sanding guide](../how-to-sand-wood-the-right-way/) covers techniques that make less dust.
+
+## Using a Shed as a Workshop
+
+If you have no garage or basement, a garden shed can become a small, dedicated workshop. A shed for this use benefits from a window for light and air, a wider door for carrying boards, and a floor that can take a heavy bench. Plan power and lighting before you build.
+
+Our [How to Build a Shed](../how-to-build-a-shed/) overview walks through the stages. If you're comparing shed designs, our [My Shed Plans review](../my-shed-plans-review/) looks at one large shed plan library and its free sample plan.
 
 ## Common Mistakes
 
