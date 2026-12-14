@@ -11,19 +11,21 @@ export interface Props {
 const { offerKey, placement = "bottom", articleId = "" } = Astro.props;
 const offer = getOffer(offerKey);
 const href = hoplinkWithTid(offer.url, placement, articleId);
+// GoatCounter でCTAのクリック数を数える（売上が出る前でも、どの記事のCTAが押されたか分かる）
+const clickName = `cta-${placement}-${articleId}`;
 ---
 {
   placement === "top" ? (
     <aside class="cta-top">
       <p>
         <strong>{offer.topLead}</strong> {offer.pitch}{" "}
-        <a href={href} rel="nofollow sponsored noopener" target="_blank">{offer.ctaText} &rarr;</a>
+        <a href={href} rel="nofollow sponsored noopener" target="_blank" data-goatcounter-click={clickName}>{offer.ctaText} &rarr;</a>
       </p>
     </aside>
   ) : (
     <div class="cta">
       <p class="cta-pitch">{offer.pitch}</p>
-      <a href={href} rel="nofollow sponsored noopener" target="_blank">
+      <a href={href} rel="nofollow sponsored noopener" target="_blank" data-goatcounter-click={clickName}>
         {offer.ctaText} &rarr;
       </a>
     </div>
