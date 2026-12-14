@@ -1,0 +1,82 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout
+  title="How We Review: Editorial Policy"
+  description="How Sawdust & Plans reviews woodworking plan libraries: what we check, how scores are calculated, and how we disclose products we haven't used."
+>
+  <Header />
+  <main>
+    <h1>How We Review: Our Editorial Policy</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+    <p>
+      This page explains how we review paid woodworking plans and plan libraries, such as our
+      <a href={`${base}articles/tedswoodworking-review/`}>TedsWoodworking review</a>, and what our scores do
+      and don't mean.
+    </p>
+
+    <h2>Research-based, and labeled as such</h2>
+    <p>
+      Our current reviews are <strong>research-based</strong>. We haven't bought the libraries and built
+      projects from them, and every review says this near the top. We don't write "here's what I built"
+      posts, invent project stories, or quote buyer testimonials from sales pages, because we can't check them.
+    </p>
+
+    <h2>What we check</h2>
+    <ul>
+      <li>
+        <strong>The official sales page,</strong> opened through its direct address rather than an affiliate
+        link, for the price, the guarantee, and the contents and bonuses. Each review shows the date we
+        checked it ("Price checked").
+      </li>
+      <li><strong>The seller's claims,</strong> such as plan counts and testing, and whether they add up.</li>
+      <li>
+        <strong>What makes a plan usable:</strong> a cut list that matches the drawings, actual board sizes, a
+        clear assembly order, and specified fasteners. We use the same checklist in our project guides.
+      </li>
+    </ul>
+    <p>
+      We treat everything on a sales page as the seller's claim. Where we can't confirm something from the
+      outside, such as how consistent thousands of plans are, we say so instead of guessing.
+    </p>
+
+    <h2>How scores work</h2>
+    <ul>
+      <li>We rate each product on several criteria from 0 to 10, such as range of projects, ease of following, value for the price, guarantee and support, and sales page honesty.</li>
+      <li>The overall score is the <strong>simple average</strong> of those criteria, rounded to one decimal place. We show every criterion and a short reason, so you can weigh them differently.</li>
+      <li>Because we haven't used the product, <strong>we cap each criterion at 8</strong>. A research-based review can't earn the top marks a hands-on test could.</li>
+      <li>Unverifiable claims and urgency lower the "sales page honesty" score. They never raise any other score.</li>
+      <li>We don't score alternatives we haven't checked on the same basis. Comparison articles describe them without made-up numbers.</li>
+    </ul>
+
+    <h2>Affiliate links and independence</h2>
+    <p>
+      We earn a commission if you buy through some links, at no extra cost to you. The commission is the same
+      whatever score we give. Every review includes a "who should skip it" section and the cases where an
+      alternative is the better choice. Affiliate links are marked as sponsored. More in our
+      <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a>.
+    </p>
+
+    <h2>Keeping reviews current</h2>
+    <p>
+      Sales pages change often. We recheck prices and guarantees from time to time and update the
+      "Price checked" and "Updated" dates when we do. Always confirm the price at checkout.
+    </p>
+
+    <p>
+      Who we are and what the site is for: <a href={`${base}about/`}>About Sawdust & Plans</a>.
+    </p>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .updated {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+</style>

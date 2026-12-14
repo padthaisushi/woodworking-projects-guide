@@ -2,9 +2,11 @@
 title: "TedsWoodworking Review: Is It Worth It?"
 description: "An honest TedsWoodworking review: what the 16,000-plan library includes, what's good, what to be skeptical of, the price and refund terms, and who it suits."
 publishDate: 2026-12-14
+updatedDate: 2026-12-14
 keywords: ["tedswoodworking review", "teds woodworking review", "is tedswoodworking worth it", "tedswoodworking plans", "teds woodworking legit", "tedswoodworking pros and cons"]
 offerKey: "primary"
 category: "General Guides"
+reviewKey: "teds"
 image: "images/og/tedswoodworking-review.png"
 faqs:
   - question: "Is TedsWoodworking legit?"
@@ -21,7 +23,7 @@ faqs:
 
 TedsWoodworking is one of the most heavily advertised woodworking plan collections online, and its sales page makes big claims. This review looks at what you actually get, what's genuinely useful, what to take with a grain of salt, and who should save their money.
 
-**How we reviewed it:** We haven't bought the full package and built projects from it, so this isn't a "here's what I built" post. It's based on the official sales page (checked in December 2026) and on what makes a woodworking plan usable, which is something we write about in every project guide on this site. Where something can't be checked from the outside, we say so.
+**How we reviewed it:** We haven't bought the full package and built projects from it, so this isn't a "here's what I built" post. It's a research-based review of the official sales page (checked on 2026-12-14), judged against what makes a woodworking plan usable, which is something we write about in every project guide on this site. Where something can't be checked from the outside, we say so. The details are in [How We Evaluated It](#how-we-evaluated-it) below.
 
 ## Quick Verdict
 
@@ -72,9 +74,11 @@ It's a digital library of woodworking plans by Ted McGrath, sold through ClickBa
 - Find large collections overwhelming and tend not to finish projects
 - Would rather start with free plans first (see [TedsWoodworking alternatives](../tedswoodworking-alternatives/) for options)
 
+<!-- cta -->
+
 ## Price and Refund Terms
 
-When we checked in December 2026, the sales page offered **lifetime access for a one-time payment of $67**, and said the standard membership is moving to $39 per month. Physical copies on DVD or USB were offered for an extra fee. The page offers a **60-day money-back guarantee**, and the purchase is processed by ClickBank.
+When we checked on 2026-12-14, the sales page offered **lifetime access for a one-time payment of $67**, and said the standard membership is moving to $39 per month. Physical copies on DVD or USB were offered for an extra fee. The page offers a **60-day money-back guarantee**, and the purchase is processed by ClickBank.
 
 Sales page offers change, so confirm the price and terms at checkout. If you buy, note the date and open several plans you'd really build during the first couple of weeks, so you can make a refund decision in good time.
 
@@ -100,7 +104,7 @@ Whether a plan comes from TedsWoodworking, a magazine, or a free website, check 
 4. **Are fasteners and glue specified?** Look for screw sizes and pilot holes (see our [pilot hole chart](../screw-into-wood-without-splitting/)) and the right [glue for the job](../choose-the-right-wood-glue/).
 5. **Does it fit your tools?** Check whether it needs a table saw, router, or other tools you don't have.
 
-If a plan fails two or more of these, pick a different one.
+If a plan fails two or more of these, pick a different one. Our free, printable [Beginner Cut-List Template](../../cut-list-template/) gives you a blank sheet for writing out any plan's parts with actual dimensions, so you can check the numbers before you buy lumber.
 
 ## Projects to Try First
 
@@ -112,6 +116,18 @@ If you buy it, start small and finish something. Good first picks are the same k
 - [A simple bookshelf](../build-a-simple-bookshelf/), then a [storage bench](../build-a-wooden-storage-bench/)
 
 Compare the library's version with our guide. Where the two differ, you'll learn something about how plans are written.
+
+## How We Evaluated It
+
+This is a research-based review, not a hands-on test. Here's exactly what that means:
+
+- **What we checked:** The official sales page, opened through its direct address rather than an affiliate link, on 2026-12-14. We noted the price, the guarantee, the list of contents and bonuses, and the claims about the library.
+- **What we didn't do:** We haven't bought the library or built projects from its plans, so we don't report on plan quality we haven't seen. We also don't repeat the buyer stories on the sales page (such as selling projects to cover the cost), because we can't check them.
+- **How the score works:** We rate five criteria from 0 to 10 based on what we could confirm, and the overall score is their simple average. Unverifiable claims and urgency lower the "sales page honesty" score; they never raise anything else.
+- **What we earn:** We get the same commission whatever score we give, so a higher score doesn't pay us more. Because we haven't used the library, we don't give any criterion more than 8.
+- **When we update:** Sales pages change. We recheck the price and guarantee from time to time and change the "price checked" date when we do.
+
+Our [How We Review](../../how-we-review/) page explains the same rules for every review on this site.
 
 ## The Bottom Line
 

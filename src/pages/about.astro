@@ -7,22 +7,64 @@ const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout
   title="About Sawdust & Plans"
-  description="Why we write about woodworking and how we choose the plans and products we recommend."
+  description="Who writes Sawdust & Plans, what the site is for, how we write our project guides, and how we disclose reviews of products we haven't used."
 >
   <Header />
   <main>
     <h1>About Sawdust & Plans</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+
+    <h2>What this site is for</h2>
     <p>
-      Sawdust & Plans is a small, independent site focused on one thing: practical, beginner-friendly
-      woodworking guidance. No showroom photos, no jargon-heavy tutorials — just clear, step-by-step
-      guides for the projects and problems real hobbyist woodworkers run into.
+      Sawdust & Plans is a small, independent site with practical, beginner-friendly woodworking guides:
+      first projects, basic techniques, tools and materials, and how to read and check a plan before you cut.
     </p>
+
+    <h2>Who writes it</h2>
     <p>
-      We research each topic carefully and link out to plans and products we believe are genuinely
-      useful. Some of those links are affiliate links, which means we may earn a small commission if
-      you make a purchase — at no extra cost to you. See our{" "}
-      <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a> page for details.
+      Articles are written and edited by the <strong>Sawdust & Plans Editorial Team</strong>. We aren't a
+      woodworking school or a tool maker. Our guides cover general practice; always follow the manuals and
+      safety instructions for your own tools, and wear proper eye and hearing protection.
+    </p>
+
+    <h2>How we write our guides</h2>
+    <ul>
+      <li><strong>Research, not stories.</strong> Our guides are based on widely used woodworking practice. We don't invent "here's what I built last weekend" stories or quote testimonials we can't check.</li>
+      <li><strong>Actual dimensions.</strong> We give lumber sizes as actual dimensions where it matters (a 2x4 is 1-1/2" x 3-1/2"), because nominal sizes cause most beginner cut-list mistakes.</li>
+      <li><strong>Safety first.</strong> Where a step involves a power tool, we point to the safety basics instead of skipping them.</li>
+      <li><strong>Updated when things change.</strong> Articles we've reviewed again show an "Updated" date at the top.</li>
+    </ul>
+
+    <h2>Reviews of products we haven't used</h2>
+    <p>
+      Some of our reviews cover paid plan libraries we haven't bought and built from. When that's the case,
+      the review says so near the top, the score is labeled as research-based, and we only report what we
+      could confirm from the official sales page and other public information. We never describe builds we
+      haven't done. Our <a href={`${base}how-we-review/`}>How We Review</a> page explains the method and how
+      scores are calculated.
+    </p>
+
+    <h2>How the site makes money</h2>
+    <p>
+      Some links on this site are affiliate links, including links to TedsWoodworking through ClickBank. If
+      you buy through one, we may earn a commission at no extra cost to you. The commission is the same
+      whatever score we give, and every review lists the cases where you'd be better off with something else.
+      Affiliate links are marked as sponsored. See our
+      <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a> for details.
+    </p>
+
+    <h2>Free resources</h2>
+    <p>
+      Our printable <a href={`${base}cut-list-template/`}>Beginner Cut-List Template</a> is free to read and
+      print, with no sign-up.
     </p>
   </main>
   <Footer />
 </BaseLayout>
+
+<style>
+  .updated {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+</style>

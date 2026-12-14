@@ -5,8 +5,11 @@ import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import AffiliateCTA from "../../components/AffiliateCTA.astro";
+import ReviewSummary from "../../components/ReviewSummary.astro";
+import ReviewScores from "../../components/ReviewScores.astro";
 import { categorySlug } from "../../lib/categories";
 import { buildRelatedMap } from "../../lib/related";
+import { getOffer, hoplinkWithTid } from "../../config/affiliate";
 
 export async function getStaticPaths() {
   const articles = await getCollection("articles");
@@ -18,7 +21,17 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props;
 const { Content, headings } = await render(article);
-const toc = headings.filter((h) => h.depth === 2);
+const reviewKey = article.data.reviewKey;
+// レビュー記事は、テンプレートが出すスコア・良い点/物足りない点の見出しも目次に入れる
+const toc = [
+  ...(reviewKey
+    ? [
+        { slug: "our-score", text: "Our Score" },
+        { slug: "pros-and-cons", text: "Pros and Cons at a Glance" },
+      ]
+    : []),
+  ...headings.filter((h) => h.depth === 2),
+];
 
 const allArticles = await getCollection("articles");
 const related = buildRelatedMap(allArticles).get(article.id) ?? [];
@@ -27,6 +40,29 @@ const base = import.meta.env.BASE_URL;
 const wordCount = article.body ? article.body.trim().split(/\s+/).length : 0;
 const readingMinutes = Math.max(1, Math.round(wordCount / 200));
 const catSlug = categorySlug(article.data.category);
+const SITE_NAME = "Sawdust & Plans";
+const AUTHOR = `${SITE_NAME} Editorial Team`;
+const aboutURL = `${base}about/`;
+const methodURL = `${base}how-we-review/`;
+const fmtDate = (d: Date) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const updated = article.data.updatedDate;
+
+// 本文の <!-- cta --> を記事中盤の CTA（tid は m + スラッグ）に置き換える。
+// 記事本文にリンクを直書きしないルールを守るため、リンク先と文言は affiliate.ts から取る。
+const CTA_MARKER = /<!--\s*cta\s*-->/g;
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const renderedHtml = article.rendered?.html ?? "";
+let bodyHtml: string | null = null;
+if (CTA_MARKER.test(renderedHtml)) {
+  const offer = getOffer(article.data.offerKey);
+  const href = hoplinkWithTid(offer.url, "middle", article.id);
+  const midCta =
+    `<div class="cta-middle"><p class="cta-pitch">${esc(offer.midLead)}</p>` +
+    `<a href="${esc(href)}" rel="nofollow sponsored noopener" target="_blank" data-goatcounter-click="cta-middle-${esc(article.id)}">${esc(offer.ctaText)} &rarr;</a></div>`;
+  bodyHtml = renderedHtml.replace(CTA_MARKER, midCta);
+} else if ((article.body ?? "").includes("<!-- cta -->")) {
+  throw new Error(`<!-- cta --> marker in ${article.id} did not survive Markdown rendering`);
+}
 
 const canonicalURL = new URL(`${base}articles/${article.id}/`, Astro.site);
 const siteHome = new URL(base, Astro.site);
@@ -40,7 +76,8 @@ const articleSchema = {
   headline: article.data.title,
   description: article.data.description,
   datePublished: article.data.publishDate.toISOString(),
-  author: { "@type": "Organization", name: "Sawdust & Plans" },
+  ...(updated ? { dateModified: updated.toISOString() } : {}),
+  author: { "@type": "Organization", name: AUTHOR, url: new URL(aboutURL, Astro.site).toString() },
   publisher: { "@type": "Organization", name: "Sawdust & Plans" },
   mainEntityOfPage: canonicalURL.toString(),
   ...(ogImage ? { image: new URL(ogImage, Astro.site).toString() } : {}),
@@ -82,10 +119,12 @@ const faqSchema =
       <a href={categoryURL} class={`badge badge--${catSlug}`}>{article.data.category}</a>
       <h1>{article.data.title}</h1>
       <p class="meta">
-        {article.data.publishDate.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
-        &middot; {readingMinutes} min read
+        By <a href={aboutURL}>{AUTHOR}</a> &middot;{" "}
+        {updated ? <>Updated <time datetime={updated.toISOString().slice(0, 10)}>{fmtDate(updated)}</time></> : <time datetime={article.data.publishDate.toISOString().slice(0, 10)}>{fmtDate(article.data.publishDate)}</time>}
+        {" "}&middot; {readingMinutes} min read &middot; <a href={methodURL}>How we review</a>
       </p>
       <Disclosure />
+      {reviewKey && <ReviewSummary reviewKey={reviewKey} extra={article.data.verdictExtra} />}
       <AffiliateCTA offerKey={article.data.offerKey} placement="top" articleId={article.id} />
 
       {
@@ -103,8 +142,10 @@ const faqSchema =
         )
       }
 
+      {reviewKey && <ReviewScores reviewKey={reviewKey} methodHref={methodURL} />}
+
       <div class="content">
-        <Content />
+        {bodyHtml !== null ? <Fragment set:html={bodyHtml} /> : <Content />}
       </div>
 
       {
@@ -197,6 +238,43 @@ const faqSchema =
   .content :global(ul),
   .content :global(ol) {
     padding-left: 1.25rem;
+  }
+  .meta a {
+    color: var(--color-muted);
+  }
+  /* 本文中の <!-- cta --> を置き換えた中盤の CTA */
+  .content :global(.cta-middle) {
+    margin: 2rem 0;
+    text-align: center;
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .content :global(.cta-middle .cta-pitch) {
+    margin: 0 0 1rem;
+    color: var(--color-muted);
+  }
+  .content :global(.cta-middle a) {
+    display: inline-block;
+    background: var(--color-accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.85rem 1.5rem;
+    border-radius: 6px;
+  }
+  .content :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+  }
+  .content :global(th),
+  .content :global(td) {
+    border: 1px solid var(--color-border);
+    padding: 0.45rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
   }
   .related {
     margin-top: 2.5rem;

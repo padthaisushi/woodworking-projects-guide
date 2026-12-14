@@ -2,9 +2,12 @@
 title: "TedsWoodworking Alternatives: Free and Paid Options Compared"
 description: "Comparing TedsWoodworking with free plan sites, single paid plans, magazine memberships, and drawing your own, with a table to help you pick."
 publishDate: 2026-12-14
+updatedDate: 2026-12-14
 keywords: ["tedswoodworking alternatives", "teds woodworking alternative", "sites like tedswoodworking", "best woodworking plans", "free woodworking plans vs paid", "where to get woodworking plans"]
 offerKey: "primary"
 category: "General Guides"
+reviewKey: "teds"
+verdictExtra: "You want one specific piece done right (a single paid plan), you want to learn technique (a magazine membership), or you haven't finished a first project yet (free plans)."
 image: "images/og/tedswoodworking-alternatives.png"
 faqs:
   - question: "What is the best free alternative to TedsWoodworking?"
@@ -20,6 +23,8 @@ faqs:
 ---
 
 TedsWoodworking is a large, one-time-purchase library of woodworking plans (see our full [TedsWoodworking review](../tedswoodworking-review/)). It isn't the only way to get good plans, and for some builders it isn't the best one. This guide compares the main alternatives so you can choose what fits the way you build.
+
+**How we compared them:** We haven't bought TedsWoodworking or every option below and built from them. This comparison is research-based: what each option offers, the official TedsWoodworking sales page (checked on 2026-12-14), and what makes a plan usable, which we cover in our project guides. The score above is for TedsWoodworking only; see [How We Compared Them](#how-we-compared-them) for why we don't score the alternatives.
 
 ## Quick Comparison
 
@@ -81,7 +86,7 @@ Every project guide on this site explains the why behind each step, not just the
 - [Storage bench with a hinged lid](../build-a-wooden-storage-bench/)
 - [Basic outdoor table](../build-a-basic-outdoor-table/)
 
-The trade-off is range: we cover a few dozen topics, not thousands of projects.
+The trade-off is range: we cover a few dozen topics, not thousands of projects. Whichever source you use, our free, printable [Beginner Cut-List Template](../../cut-list-template/) helps you write out the parts and check a plan before you cut.
 
 ## When TedsWoodworking Still Makes Sense
 
@@ -92,6 +97,10 @@ A big library like TedsWoodworking is worth considering if:
 - You're comfortable checking a plan's measurements before you cut
 
 If you'd rather get one heirloom piece perfect, a single paid plan is usually a better fit. If you're just starting out, free plans and our guides will carry you a long way.
+
+**Price and guarantee:** When we checked the sales page on 2026-12-14, it offered **lifetime access for a one-time $67** (and said the standard price is moving to $39 per month), with a **60-day money-back guarantee**. Purchases are processed by ClickBank. Offers change, so confirm the details at checkout.
+
+<!-- cta -->
 
 ## When an Alternative Is the Better Choice
 
@@ -106,3 +115,12 @@ If you'd rather get one heirloom piece perfect, a single paid plan is usually a 
 2. **Check your tools.** Pick plans that match what you own. Our guide to [essential beginner tools](../essential-woodworking-tools-for-beginners/) can help you decide what's worth buying.
 3. **Judge the plan, not the brand.** Whatever the source, check that the cut list matches the drawings, that board sizes are actual (a 2x4 is 1-1/2" x 3-1/2"), and that the assembly order is clear.
 4. **Start small.** Finish a small project first. It teaches you more about reading plans than any amount of browsing.
+
+## How We Compared Them
+
+- **What we checked:** The TedsWoodworking sales page through its direct address (not an affiliate link) on 2026-12-14, for the price, guarantee, and contents. For the other options, we describe what kind of plans each one offers and how it's usually paid for.
+- **Why there are no prices or scores for the alternatives:** Plan prices and memberships change often, and we didn't check each one on the same day. Rather than print numbers we can't stand behind, we show the cost type (free, per plan, subscription).
+- **What we didn't do:** We haven't built from every source listed here, and we don't report results we haven't seen.
+- **What we earn:** We only earn a commission from TedsWoodworking. That's why we list the cases where an alternative is the better choice.
+
+Our [How We Review](../../how-we-review/) page explains the same rules for every review on this site.

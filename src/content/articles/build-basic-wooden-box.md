@@ -46,4 +46,4 @@ A basic wooden box is a compact project that introduces squaring, joining, and f
 
 ## Where to Go From Here
 
-Once you're comfortable with basic butt-joint boxes, the natural next step is learning [simple joinery](../basic-wood-joinery-techniques/) (like rabbets or dadoes) for stronger, cleaner-looking builds. A structured woodworking plans library can walk you through that progression with clear plans rather than trial and error. See our [TedsWoodworking review](../tedswoodworking-review/) for an honest look at one large plan library.
+Once you're comfortable with basic butt-joint boxes, the natural next step is learning [simple joinery](../basic-wood-joinery-techniques/) (like rabbets or dadoes) for stronger, cleaner-looking builds. A structured woodworking plans library can walk you through that progression with clear plans rather than trial and error. See our [TedsWoodworking review](../tedswoodworking-review/) for an honest look at one large plan library. To size your own version, our free, printable [Beginner Cut-List Template](../../cut-list-template/) walks through a small box cut list as its example.

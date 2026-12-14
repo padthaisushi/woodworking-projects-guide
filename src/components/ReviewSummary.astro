@@ -1,0 +1,74 @@
+---
+// レビュー記事の冒頭に置く「結論を先に」ボックス（総合スコア・価格・保証・向く人）
+import { getReview, overallScore } from "../config/reviews";
+
+export interface Props {
+  reviewKey: string;
+  // 代替案記事などで「こういう人は別の選択肢を」を1行足すとき
+  extra?: string;
+}
+
+const { reviewKey, extra } = Astro.props;
+const r = getReview(reviewKey);
+const score = overallScore(r);
+---
+<section class="verdict" aria-label="The short version">
+  <div class="verdict-head">
+    <p class="verdict-title">The short version: {r.product}</p>
+    <p class="verdict-score"><a href="#our-score"><strong>{score.toFixed(1)}</strong>/10</a></p>
+  </div>
+  <ul>
+    <li><strong>Price:</strong> {r.price}</li>
+    <li><strong>Guarantee:</strong> {r.guarantee}</li>
+    <li><strong>Best for:</strong> {r.bestFor}</li>
+    {extra && <li><strong>Consider an alternative if:</strong> {extra}</li>}
+  </ul>
+  <p class="verdict-note">
+    Price checked: {r.priceChecked} on the official sales page. Research-based score; we haven't used the paid
+    product ourselves.
+  </p>
+</section>
+
+<style>
+  .verdict {
+    border: 2px solid var(--color-accent);
+    border-radius: 10px;
+    background: var(--color-card-bg);
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0 1rem;
+  }
+  .verdict-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+  }
+  .verdict-title {
+    margin: 0;
+    font-weight: 700;
+  }
+  .verdict-score {
+    margin: 0;
+    white-space: nowrap;
+  }
+  .verdict-score a {
+    text-decoration: none;
+    color: var(--color-text);
+  }
+  .verdict-score strong {
+    font-size: 1.6rem;
+    color: var(--color-accent);
+  }
+  .verdict ul {
+    margin: 0.6rem 0;
+    padding-left: 1.1rem;
+  }
+  .verdict li {
+    margin: 0.3rem 0;
+  }
+  .verdict-note {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--color-muted);
+  }
+</style>

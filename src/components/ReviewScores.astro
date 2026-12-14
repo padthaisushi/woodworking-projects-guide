@@ -1,0 +1,92 @@
+---
+// レビュー記事の「スコア内訳」と「良い点／物足りない点」の対比表
+import { getReview, overallScore } from "../config/reviews";
+
+export interface Props {
+  reviewKey: string;
+  // 評価方法ページへのリンク
+  methodHref: string;
+}
+
+const { reviewKey, methodHref } = Astro.props;
+const r = getReview(reviewKey);
+const score = overallScore(r);
+---
+<section class="review-scores">
+  <h2 id="our-score">Our Score: {score.toFixed(1)}/10</h2>
+  <table>
+    <thead>
+      <tr><th>Criterion</th><th>Score</th><th>Why</th></tr>
+    </thead>
+    <tbody>
+      {r.criteria.map((c) => (
+        <tr>
+          <td>{c.name}</td>
+          <td class="num">{c.score.toFixed(1)}</td>
+          <td>{c.note}</td>
+        </tr>
+      ))}
+      <tr class="total">
+        <td>Overall</td>
+        <td class="num">{score.toFixed(1)}</td>
+        <td>Average of the criteria above</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="basis">
+    {r.scoreBasis} <a href={methodHref}>How we review</a>.
+  </p>
+
+  <h2 id="pros-and-cons">Pros and Cons at a Glance</h2>
+  <table class="pros-cons">
+    <thead>
+      <tr><th>What it does well</th><th>Where it falls short</th></tr>
+    </thead>
+    <tbody>
+      {Array.from({ length: Math.max(r.pros.length, r.cons.length) }, (_, i) => (
+        <tr>
+          <td>{r.pros[i] ? `✓ ${r.pros[i]}` : ""}</td>
+          <td>{r.cons[i] ? `✗ ${r.cons[i]}` : ""}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</section>
+
+<style>
+  .review-scores h2 {
+    margin-top: 2rem;
+    scroll-margin-top: 1rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    background: var(--color-card-bg);
+  }
+  th,
+  td {
+    border: 1px solid var(--color-border);
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--color-bg);
+  }
+  .num {
+    text-align: center;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .total td {
+    font-weight: 700;
+  }
+  .basis {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+  }
+  .pros-cons td {
+    width: 50%;
+  }
+</style>

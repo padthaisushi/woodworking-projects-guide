@@ -4,7 +4,11 @@ const base = import.meta.env.BASE_URL;
 ---
 <footer>
   <p>&copy; {year} Sawdust & Plans. All rights reserved.</p>
-  <p><a href={`${base}privacy/`}>Privacy & Affiliate Disclosure</a></p>
+  <p class="footer-links">
+    <a href={`${base}about/`}>About</a> &middot;
+    <a href={`${base}how-we-review/`}>How We Review</a> &middot;
+    <a href={`${base}privacy/`}>Privacy & Affiliate Disclosure</a>
+  </p>
 </footer>
 
 <style>

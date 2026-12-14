@@ -87,4 +87,4 @@ As the FAQ mentions, let boards sit indoors for a while before cutting so they c
 
 ## Building Wood Knowledge Over Time
 
-Wood selection is one of those skills that improves with hands-on experience across a few different projects. A structured woodworking plans library often specifies the exact recommended wood for each build, which is a fast way to build intuition for what works where. Our [TedsWoodworking review](../tedswoodworking-review/) takes an honest look at one large plan library.
+Wood selection is one of those skills that improves with hands-on experience across a few different projects. A structured woodworking plans library often specifies the exact recommended wood for each build, which is a fast way to build intuition for what works where. Our [TedsWoodworking review](../tedswoodworking-review/) takes an honest look at one large plan library. Our free, printable [Beginner Cut-List Template](../../cut-list-template/) includes a nominal vs. actual size chart to keep by the lumber rack.

@@ -44,4 +44,4 @@ More beginner projects go wrong from measuring and marking errors than from cutt
 
 ## Why This Skill Compounds
 
-Accurate measuring and marking is the single skill that most affects whether joints fit cleanly (see our [basic wood joinery guide](../basic-wood-joinery-techniques/)) and furniture ends up square. A structured woodworking plans library provides exact, pre-calculated measurements for each cut, which is a great way to build confidence while this skill develops.
+Accurate measuring and marking is the single skill that most affects whether joints fit cleanly (see our [basic wood joinery guide](../basic-wood-joinery-techniques/)) and furniture ends up square. A structured woodworking plans library provides exact, pre-calculated measurements for each cut, which is a great way to build confidence while this skill develops. When you work out your own measurements, our free, printable [Beginner Cut-List Template](../../cut-list-template/) gives you a sheet for listing each part with actual dimensions.
