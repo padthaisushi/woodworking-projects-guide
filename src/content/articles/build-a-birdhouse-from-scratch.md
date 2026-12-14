@@ -5,6 +5,7 @@ publishDate: 2026-08-07
 keywords: ["how to build a birdhouse", "DIY birdhouse plans", "beginner birdhouse woodworking project", "birdhouse entrance hole size drainage ventilation"]
 offerKey: "primary"
 category: "Beginner Projects"
+image: "images/og/build-a-birdhouse-from-scratch.png"
 faqs:
   - question: "Should a birdhouse have a perch?"
     answer: "No. Cavity-nesting birds don't need a perch to get in, and a perch below the entrance can give predators and aggressive competing birds something to stand on. A slightly rough front panel, or a few shallow saw kerfs inside below the hole, helps fledglings climb out."

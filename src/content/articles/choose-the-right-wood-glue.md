@@ -5,6 +5,7 @@ publishDate: 2026-08-12
 keywords: ["best wood glue for beginners", "how to choose wood glue", "wood glue types explained", "PVA vs polyurethane vs epoxy wood glue", "wood glue minimum temperature cold garage"]
 offerKey: "primary"
 category: "Tools & Materials"
+image: "images/og/choose-the-right-wood-glue.png"
 faqs:
   - question: "How long should I clamp wood glue?"
     answer: "For standard PVA (yellow) glue, many manufacturers suggest roughly 30 to 60 minutes of clamping for unstressed joints in a warm room. Cold, humid shops and dense hardwoods take longer, so always check the time printed on your bottle."

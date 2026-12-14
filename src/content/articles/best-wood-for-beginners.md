@@ -5,6 +5,7 @@ publishDate: 2026-08-10
 keywords: ["best wood for beginners", "easiest wood to work with", "beginner woodworking wood types", "pine vs poplar for beginners"]
 offerKey: "primary"
 category: "Tools & Materials"
+image: "images/og/best-wood-for-beginners.png"
 faqs:
   - question: "Is pine or poplar better for a first project?"
     answer: "Both are good. Pine is usually the cheapest and easiest to find, and it is soft enough to cut and sand quickly. Poplar costs a little more but is harder, smoother, and takes paint very well. For a painted piece poplar is a great choice; for a low-cost practice build, pine is hard to beat."

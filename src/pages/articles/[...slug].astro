@@ -31,6 +31,8 @@ const catSlug = categorySlug(article.data.category);
 const canonicalURL = new URL(`${base}articles/${article.id}/`, Astro.site);
 const siteHome = new URL(base, Astro.site);
 const categoryURL = `${base}category/${catSlug}/`;
+// OGP 画像: frontmatter の image（public/ からの相対パス）を BaseLayout に渡す
+const ogImage = article.data.image ? `${base}${article.data.image}` : undefined;
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -41,6 +43,7 @@ const articleSchema = {
   author: { "@type": "Organization", name: "Sawdust & Plans" },
   publisher: { "@type": "Organization", name: "Sawdust & Plans" },
   mainEntityOfPage: canonicalURL.toString(),
+  ...(ogImage ? { image: new URL(ogImage, Astro.site).toString() } : {}),
 };
 
 const breadcrumbSchema = {
@@ -67,7 +70,7 @@ const faqSchema =
       }
     : null;
 ---
-<BaseLayout title={article.data.title} description={article.data.description}>
+<BaseLayout title={article.data.title} description={article.data.description} image={ogImage}>
   <Header />
   <main>
     <nav class="breadcrumbs" aria-label="Breadcrumb">

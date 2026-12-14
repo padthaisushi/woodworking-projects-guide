@@ -5,6 +5,7 @@ publishDate: 2026-11-30
 keywords: ["wooden bookends from 2x4", "DIY bookends scrap wood", "how to make bookends hand tools", "easy wooden gift to make", "bookends that don't slide"]
 offerKey: "primary"
 category: "Beginner Projects"
+image: "images/pin_wood_bookends.png"
 faqs:
   - question: "Why do wooden bookends slide, and how do I stop them?"
     answer: "Wood is light compared with metal, and bare wood slides easily on a smooth shelf. Make the bookends from two layers of 2x4 so they have some weight, keep the bottom flat, and stick rubber or cork pads underneath. If a long row of books still pushes them, stand one end against the side of the bookcase or a wall, or add steel washers in a hidden pocket in the base."

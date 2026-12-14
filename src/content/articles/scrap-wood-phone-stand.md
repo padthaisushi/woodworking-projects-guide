@@ -5,6 +5,7 @@ publishDate: 2026-11-28
 keywords: ["wooden phone stand from scrap wood", "2x4 phone stand", "DIY phone stand hand tools", "easy wooden gift to make", "scrap wood phone holder"]
 offerKey: "primary"
 category: "Beginner Projects"
+image: "images/pin_wood_phone_stand.png"
 faqs:
   - question: "How wide should the slot be for a phone in a case?"
     answer: "Measure the phone in its case at the thickest point and add about 1/16 inch. Most phones in a slim case need a slot between 7/16 and 1/2 inch wide, and a thick rugged case may need 5/8 inch. Test with a scrap before cutting the good block, because a slot that is too tight can scratch the case and one that is too loose lets the phone lean too far back."

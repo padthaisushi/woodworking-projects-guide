@@ -5,6 +5,7 @@ publishDate: 2026-11-16
 keywords: ["cedar fence picket planter box", "fence picket planter box plans", "cheap DIY planter box", "planter box cut list", "planter box without a table saw"]
 offerKey: "primary"
 category: "Beginner Projects"
+image: "images/og/cedar-fence-picket-planter-box.png"
 faqs:
   - question: "How many fence pickets do I need for a planter box?"
     answer: "This plan uses three 6-foot cedar fence pickets and one 8-foot 2x2 for a planter about 24 inches long, 11 inches wide, and 11 inches tall. Buy one extra picket if you want a spare for a split board or a miscut."

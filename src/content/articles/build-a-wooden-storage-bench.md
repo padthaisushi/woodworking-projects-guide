@@ -5,6 +5,7 @@ publishDate: 2026-08-18
 keywords: ["how to build a storage bench", "DIY wooden storage bench plans", "wood storage bench with lid", "storage bench hinged lid support"]
 offerKey: "primary"
 category: "Furniture & Storage"
+image: "images/og/build-a-wooden-storage-bench.png"
 faqs:
   - question: "How thick should the wood be for a storage bench?"
     answer: "For a bench that adults will sit on, 3/4-inch plywood or solid boards are a common choice for the box and lid. Thinner material can work for a small decorative bench, but it needs more internal bracing to avoid flexing."

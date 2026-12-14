@@ -5,6 +5,7 @@ publishDate: 2026-12-14
 keywords: ["tedswoodworking review", "teds woodworking review", "is tedswoodworking worth it", "tedswoodworking plans", "teds woodworking legit", "tedswoodworking pros and cons"]
 offerKey: "primary"
 category: "General Guides"
+image: "images/og/tedswoodworking-review.png"
 faqs:
   - question: "Is TedsWoodworking legit?"
     answer: "It's a real digital product sold through ClickBank, a long-running marketplace for downloadable products, and buyers get access to a members area of plans. Whether it's worth it depends on what you expect: it's a very large plan collection at a low one-time price, but claims like the exact plan count and that every plan was built and tested can't be checked from outside, so judge it by the plans you actually open."

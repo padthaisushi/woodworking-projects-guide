@@ -5,6 +5,7 @@ publishDate: 2026-08-16
 keywords: ["how to finish wood", "stain vs paint wood", "wood sealant guide", "polyurethane in cold garage"]
 offerKey: "primary"
 category: "Techniques & Skills"
+image: "images/og/how-to-finish-wood.png"
 faqs:
   - question: "Do I need to seal wood after staining?"
     answer: "Usually, yes. Most stains add color but very little protection. A clear topcoat such as polyurethane or a wipe-on finish protects the surface from moisture and wear, especially on tables, shelves, and anything outdoors. Check that the stain and topcoat are compatible."

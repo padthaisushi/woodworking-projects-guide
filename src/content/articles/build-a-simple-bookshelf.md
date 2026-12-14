@@ -5,6 +5,7 @@ publishDate: 2026-08-17
 keywords: ["how to build a simple bookshelf", "DIY bookshelf plans", "beginner bookshelf woodworking project", "dado vs pocket hole bookshelf"]
 offerKey: "primary"
 category: "Furniture & Storage"
+image: "images/og/build-a-simple-bookshelf.png"
 faqs:
   - question: "Do I need a back panel on a DIY bookshelf?"
     answer: "Yes, strongly recommended. A full plywood back significantly improves rigidity and keeps the whole unit square over time, especially once loaded with books."

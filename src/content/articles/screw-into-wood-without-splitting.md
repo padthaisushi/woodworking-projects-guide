@@ -5,6 +5,7 @@ publishDate: 2026-11-18
 keywords: ["how to screw into wood without splitting", "wood splitting when screwing near end", "pilot hole size chart", "pilot hole for #8 wood screw", "how to fix a split board screw", "how to fix a stripped screw hole in wood"]
 offerKey: "primary"
 category: "Techniques & Skills"
+image: "images/og/screw-into-wood-without-splitting.png"
 faqs:
   - question: "Do I always need a pilot hole for wood screws?"
     answer: "Not always. Screws driven into the middle of a softwood board, away from the ends and edges, often go in fine without one. Near an end, near an edge, in hardwood, or in thin stock like fence pickets and plywood edges, a pilot hole is the simplest way to prevent splits."

@@ -5,6 +5,7 @@ publishDate: 2026-12-14
 keywords: ["tedswoodworking alternatives", "teds woodworking alternative", "sites like tedswoodworking", "best woodworking plans", "free woodworking plans vs paid", "where to get woodworking plans"]
 offerKey: "primary"
 category: "General Guides"
+image: "images/og/tedswoodworking-alternatives.png"
 faqs:
   - question: "What is the best free alternative to TedsWoodworking?"
     answer: "For beginner furniture, free plan sites such as Ana White and Kreg's Buildsomething are popular starting points because their plans are written for common lumber and basic tools. Community sites like Instructables have a huge range but vary a lot in quality, so check each plan carefully."
