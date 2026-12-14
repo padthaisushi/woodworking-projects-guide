@@ -6,6 +6,7 @@ import Footer from "../../components/Footer.astro";
 import Disclosure from "../../components/Disclosure.astro";
 import AffiliateCTA from "../../components/AffiliateCTA.astro";
 import { categorySlug } from "../../lib/categories";
+import { buildRelatedMap } from "../../lib/related";
 
 export async function getStaticPaths() {
   const articles = await getCollection("articles");
@@ -20,19 +21,7 @@ const { Content, headings } = await render(article);
 const toc = headings.filter((h) => h.depth === 2);
 
 const allArticles = await getCollection("articles");
-const others = allArticles.filter((a) => a.id !== article.id);
-
-function relatedScore(a: (typeof others)[number]) {
-  const sharedKeywords = a.data.keywords.filter((k) => article.data.keywords.includes(k)).length;
-  const sameCategory = a.data.category === article.data.category ? 1 : 0;
-  return sharedKeywords * 2 + sameCategory;
-}
-
-const related = others
-  .map((a) => ({ a, score: relatedScore(a) }))
-  .sort((x, y) => y.score - x.score || y.a.data.publishDate.valueOf() - x.a.data.publishDate.valueOf())
-  .slice(0, 3)
-  .map(({ a }) => a);
+const related = buildRelatedMap(allArticles).get(article.id) ?? [];
 
 const base = import.meta.env.BASE_URL;
 const wordCount = article.body ? article.body.trim().split(/\s+/).length : 0;
@@ -41,6 +30,7 @@ const catSlug = categorySlug(article.data.category);
 
 const canonicalURL = new URL(`${base}articles/${article.id}/`, Astro.site);
 const siteHome = new URL(base, Astro.site);
+const categoryURL = `${base}category/${catSlug}/`;
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -58,7 +48,7 @@ const breadcrumbSchema = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: siteHome.toString() },
-    { "@type": "ListItem", position: 2, name: article.data.category, item: `${siteHome}?category=${catSlug}` },
+    { "@type": "ListItem", position: 2, name: article.data.category, item: new URL(categoryURL, Astro.site).toString() },
     { "@type": "ListItem", position: 3, name: article.data.title, item: canonicalURL.toString() },
   ],
 };
@@ -82,17 +72,18 @@ const faqSchema =
   <main>
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href={base}>Home</a> <span>/</span>
-      <a href={`${base}?category=${catSlug}`}>{article.data.category}</a> <span>/</span>
+      <a href={categoryURL}>{article.data.category}</a> <span>/</span>
       <span aria-current="page">{article.data.title}</span>
     </nav>
     <article>
-      <span class={`badge badge--${catSlug}`}>{article.data.category}</span>
+      <a href={categoryURL} class={`badge badge--${catSlug}`}>{article.data.category}</a>
       <h1>{article.data.title}</h1>
       <p class="meta">
         {article.data.publishDate.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
         &middot; {readingMinutes} min read
       </p>
       <Disclosure />
+      <AffiliateCTA offerKey={article.data.offerKey} placement="top" articleId={article.id} />
 
       {
         toc.length > 2 && (
@@ -127,7 +118,7 @@ const faqSchema =
         )
       }
 
-      <AffiliateCTA offerKey={article.data.offerKey} />
+      <AffiliateCTA offerKey={article.data.offerKey} placement="bottom" articleId={article.id} />
     </article>
 
     {
@@ -164,6 +155,7 @@ const faqSchema =
   }
   article > .badge {
     margin-bottom: 0.6rem;
+    text-decoration: none;
   }
   .meta {
     color: var(--color-muted);

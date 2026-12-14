@@ -1,6 +1,6 @@
 ---
 title: "How to Make a Wooden Phone Stand From a 2x4 Scrap (Hand Tools Only)"
-description: "A one-block phone stand you can cut from a 2x4 offcut with a hand saw and a chisel — with exact dimensions, the slot angle, and how to size it for a phone in a case."
+description: "A one-block phone stand cut from a 2x4 offcut with a hand saw and chisel, with exact dimensions, the slot angle, and sizing for a phone in a case."
 publishDate: 2026-11-28
 keywords: ["wooden phone stand from scrap wood", "2x4 phone stand", "DIY phone stand hand tools", "easy wooden gift to make", "scrap wood phone holder"]
 offerKey: "primary"

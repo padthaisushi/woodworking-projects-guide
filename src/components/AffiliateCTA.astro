@@ -1,23 +1,47 @@
 ---
-import { getOffer } from "../config/affiliate";
+import { getOffer, hoplinkWithTid } from "../config/affiliate";
 
 export interface Props {
   offerKey: string;
+  // top: 記事冒頭の小さな案内 / bottom: 記事末尾のボタン
+  placement?: "top" | "bottom";
+  articleId?: string;
 }
 
-const { offerKey } = Astro.props;
+const { offerKey, placement = "bottom", articleId = "" } = Astro.props;
 const offer = getOffer(offerKey);
+const href = hoplinkWithTid(offer.url, placement, articleId);
 ---
-<div class="cta">
-  <a href={offer.url} rel="nofollow sponsored noopener" target="_blank">
-    {offer.ctaText} &rarr;
-  </a>
-</div>
+{
+  placement === "top" ? (
+    <aside class="cta-top">
+      <p>
+        <strong>{offer.topLead}</strong> {offer.pitch}{" "}
+        <a href={href} rel="nofollow sponsored noopener" target="_blank">{offer.ctaText} &rarr;</a>
+      </p>
+    </aside>
+  ) : (
+    <div class="cta">
+      <p class="cta-pitch">{offer.pitch}</p>
+      <a href={href} rel="nofollow sponsored noopener" target="_blank">
+        {offer.ctaText} &rarr;
+      </a>
+    </div>
+  )
+}
 
 <style>
   .cta {
     margin: 1.5rem 0;
     text-align: center;
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 1.25rem;
+  }
+  .cta-pitch {
+    margin: 0 0 1rem;
+    color: var(--color-muted);
   }
   .cta a {
     display: inline-block;
@@ -30,5 +54,18 @@ const offer = getOffer(offerKey);
   }
   .cta a:hover {
     opacity: 0.9;
+  }
+  .cta-top {
+    border-left: 4px solid var(--color-accent);
+    background: var(--color-card-bg);
+    padding: 0.75rem 1rem;
+    margin: 1.25rem 0;
+    font-size: 0.95rem;
+  }
+  .cta-top p {
+    margin: 0;
+  }
+  .cta-top a {
+    font-weight: 600;
   }
 </style>

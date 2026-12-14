@@ -40,6 +40,15 @@ const counts = Object.fromEntries(
       )
     }
 
+    <nav class="topics" aria-label="Browse by topic">
+      <span>Browse by topic:</span>
+      {
+        categories.map((c) => (
+          <a href={`${base}category/${categorySlug(c)}/`}>{c}</a>
+        ))
+      }
+    </nav>
+
     <div class="filters" role="group" aria-label="Filter articles by category">
       <button type="button" class="chip is-active" data-filter="all">
         All <span class="count">{allArticles.length}</span>
@@ -130,6 +139,14 @@ const counts = Object.fromEntries(
   .featured-desc {
     color: var(--color-muted);
     font-size: 0.95rem;
+  }
+
+  .topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    font-size: 0.92rem;
+    color: var(--color-muted);
   }
 
   .filters {

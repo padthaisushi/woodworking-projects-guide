@@ -9,6 +9,8 @@ const base = import.meta.env.BASE_URL;
 const { title, description, image = `${base}favicon.svg` } = Astro.props;
 const siteName = "Sawdust & Plans";
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+// 検索結果で切れないよう、サイト名を付けると60文字を超える場合はサイト名を省く
+const fullTitle = `${title} | ${siteName}`.length <= 60 ? `${title} | ${siteName}` : title;
 ---
 <!doctype html>
 <html lang="en">
@@ -19,7 +21,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <link rel="canonical" href={canonicalURL} />
 
-    <title>{title} | {siteName}</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
 
     <meta property="og:type" content="article" />

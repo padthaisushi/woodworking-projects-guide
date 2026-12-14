@@ -1,0 +1,133 @@
+---
+// カテゴリごとの一覧ページ。トップの絞り込みボタン（JS）は検索エンジンがたどれないため、
+// クロール可能な実ページとして用意し、各記事への内部リンク経路を増やす。
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+import { CATEGORY_SLUGS, CATEGORY_INFO } from "../../lib/categories";
+
+export async function getStaticPaths() {
+  const all = await getCollection("articles");
+  return Object.entries(CATEGORY_SLUGS)
+    .map(([category, slug]) => ({
+      params: { slug },
+      props: {
+        category,
+        articles: all
+          .filter((a) => a.data.category === category)
+          .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf()),
+      },
+    }))
+    .filter((p) => p.props.articles.length > 0);
+}
+
+const { category, articles } = Astro.props;
+const { slug } = Astro.params;
+const info = CATEGORY_INFO[category] ?? { heading: category, description: `Guides about ${category}.` };
+const base = import.meta.env.BASE_URL;
+const siteHome = new URL(base, Astro.site);
+const pageURL = new URL(`${base}category/${slug}/`, Astro.site);
+const others = Object.entries(CATEGORY_SLUGS).filter(([c]) => c !== category);
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: siteHome.toString() },
+    { "@type": "ListItem", position: 2, name: category, item: pageURL.toString() },
+  ],
+};
+---
+<BaseLayout title={info.heading} description={info.description}>
+  <Header />
+  <main>
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href={base}>Home</a> <span>/</span>
+      <span aria-current="page">{category}</span>
+    </nav>
+    <h1>{info.heading}</h1>
+    <p class="intro">{info.description}</p>
+
+    <ul class="article-list">
+      {
+        articles.map((article) => (
+          <li>
+            <a href={`${base}articles/${article.id}/`} class="card">
+              <span class="card-title">{article.data.title}</span>
+              <span class="card-desc">{article.data.description}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <nav class="other-cats" aria-label="Other topics">
+      <h2>Other topics</h2>
+      <ul>
+        {others.map(([c, s]) => (
+          <li><a href={`${base}category/${s}/`}>{c}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </main>
+  <Footer />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+</BaseLayout>
+
+<style>
+  .breadcrumbs {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+    margin-bottom: 1rem;
+  }
+  .breadcrumbs a {
+    color: var(--color-muted);
+  }
+  .intro {
+    color: var(--color-muted);
+  }
+  .article-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 0.9rem;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    text-decoration: none;
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+  }
+  .card:hover {
+    border-color: var(--color-accent);
+  }
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-text);
+  }
+  .card-desc {
+    color: var(--color-muted);
+    font-size: 0.92rem;
+  }
+  .other-cats {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-border);
+  }
+  .other-cats h2 {
+    font-size: 1.1rem;
+  }
+  .other-cats ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+  }
+</style>
