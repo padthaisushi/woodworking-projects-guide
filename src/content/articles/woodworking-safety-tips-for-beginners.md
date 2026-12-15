@@ -33,6 +33,49 @@ Woodworking is a safe hobby overall, but a few consistent habits make the differ
 
 Wood dust exposure adds up over time. Use dust collection where possible, wear a proper dust mask (not just a thin paper one) during sanding and cutting, and ventilate your workspace.
 
+## A One-Minute Check Before You Switch On
+
+Run through the same short list every time, even for a single cut:
+
+1. Glasses and hearing protection are on, and sleeves, hair, and cords are out of the way.
+2. The blade or bit is tight, sharp, and right for the material.
+3. The guard moves freely and closes by itself.
+4. The workpiece is clamped or held firmly against a fence, with the offcut free to fall.
+5. You know where both hands will be at the end of the cut, not just at the start.
+
+If a cut feels awkward or you're unsure, stop. There's almost always another way to do it, such as a different tool, a jig, or a longer board that you trim afterward.
+
+## Hazards by Tool
+
+| Tool | Main risk | Habit that helps |
+|---|---|---|
+| Circular saw | Kickback when the blade binds | Support the board so the cut opens, not closes |
+| Miter saw | Hand too close to the blade | Hold stock against the fence, and let the blade stop before you lift it |
+| Drill | Small parts spinning | Clamp the work; never hold it in your hand |
+| Router | Grabbing and jerking | Take shallow passes and feed against the bit's rotation |
+| Random-orbit sander | Fine dust | Connect a vacuum and wear a mask |
+| Chisel | Slipping toward your body | Keep it sharp, and keep both hands behind the edge |
+
+Hand tools need respect as well. A dull chisel is more dangerous than a sharp one, because it takes more force and slips more easily.
+
+## Choosing Protection That Works
+
+Everyday glasses aren't safety glasses. Look for an impact rating, such as ANSI Z87.1 in the United States, printed on the lens or frame. If you wear prescription glasses, goggles or a face shield can go over them.
+
+For dust, choose a mask or respirator with a real filter rating, such as N95, and make sure it seals around your nose and cheeks. Facial hair breaks that seal. Solvent fumes are a different problem: a dust mask doesn't stop them, so follow the product label on ventilation and cartridges.
+
+## Electricity and Extension Cords
+
+Use outdoor-rated cords outside, and keep them away from the cutting line. A thin, long cord can overheat and starve the motor, so pick one rated for your tool's current and unroll it completely. Plug into an outlet with ground-fault (GFCI) protection in garages, basements, and outdoors. For cordless tools, take the battery out before you change a blade, just as you'd unplug a corded one.
+
+## Plan for an Accident Before It Happens
+
+Keep a first-aid kit and a charged phone where you can reach them with one hand. Know where the nearest emergency room is, and tell someone when you're working alone. Mount a fire extinguisher near the door rather than behind the finishing shelf, so you don't have to walk through a fire to reach it.
+
+## Children, Pets, and Visitors
+
+Tools invite curiosity. Switch off, unplug, and lock away sharp tools when you leave, even for a few minutes. Set a clear rule that nobody speaks to you or touches you while a machine is running; they should wait where you can see them. Give anyone watching their own glasses and hearing protection.
+
 ## Common Mistakes
 
 - Removing blade guards "to see better," which removes a key safety barrier.

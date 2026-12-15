@@ -34,6 +34,49 @@ You don't need advanced joinery to build strong, good-looking projects — a han
 2. **For furniture that needs a cleaner look** — rabbets and dadoes hide end grain and add strength without much added difficulty.
 3. **For visible corners** (frames, trim) — miter joints give a clean, professional appearance.
 
+## The Five Joints Side by Side
+
+| Joint | Tools you need | Relative strength | Good first project |
+|---|---|---|---|
+| Butt | Saw, drill | Low without screws | Crate or planter |
+| Pocket hole | Drill, pocket-hole jig | Good | Face frame or simple table |
+| Rabbet | Router or table saw | Good | Small box or drawer |
+| Dado | Router or table saw | Very good for shelves | Bookshelf |
+| Miter | Accurate miter saw | Low without reinforcement | Picture frame |
+
+Strength always depends on the fit, the glue, and the direction of the load. A neat butt joint with glue and screws will outlast a sloppy dado.
+
+## How to Get a Dado That Fits
+
+A dado should be snug enough that the shelf slides in with hand pressure and stays put when you let go.
+
+1. **Measure the real board.** Plywood sold as 3/4" is often slightly thinner, so a groove cut with a 3/4" bit can be loose. Use calipers, or test with an offcut of the same sheet.
+2. **Keep it shallow.** A depth of about one third of the board's thickness is a common guideline. Going deeper weakens the side panel.
+3. **Cut in two passes.** With a router, a shallow pass followed by the final depth leaves cleaner edges and is easier to control.
+4. **Mark pairs together.** Lay both side panels next to each other and draw the dado lines across both at once, so the shelves end up level.
+
+If the groove comes out a little wide, don't rely on glue to fill it. Glue a thin strip of veneer to the shelf end, or recut the joint.
+
+## Pocket-Hole Tips
+
+Set the jig and the drill collar to your board's thickness before the first hole, and choose screws to match: coarse threads for softwood and plywood, fine threads for hardwood. Clamp the two faces flush while you drive each screw, because the angled screw tends to push the parts out of line. Stop as soon as the screw is seated. One extra turn can strip soft pine.
+
+Plan where the holes will go, too. Put them on the inside or underside, where nobody will see them, or fill them with plugs.
+
+## Reinforcing a Miter
+
+A miter is mostly end grain, so glue alone makes a fairly weak corner. You can strengthen it in several ways:
+
+- Brush a thin coat of glue onto the end grain, wait a minute or so, then add a second coat and clamp.
+- Pin the corner with small brads while the glue dries.
+- Cut a thin slot across the outside corner and glue in a slip of wood, called a spline.
+
+Use a band clamp or strong tape to pull all four corners together at once, and compare the two diagonals. If they match, the frame is square.
+
+## Practice on Scrap First
+
+Before you use a new joint in a project, make it two or three times from offcuts. Once the glue has dried for a full day, break one sample on purpose. If the wood tears and the glue line holds, the joint was good. If it separates cleanly along the glue, look at the fit, the amount of glue, or the clamping. This small test teaches you more than reading another article, and it costs almost nothing.
+
 ## Common Mistakes
 
 - Relying only on glue for butt joints without reinforcement (screws, nails, or pocket holes), leading to weaker joints over time.

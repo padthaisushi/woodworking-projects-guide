@@ -64,6 +64,50 @@ Wood expands and contracts with humidity; tight, glued-solid designs (especially
 
 **Fix:** Research wood movement basics before designing wide panel glue-ups, and leave appropriate gaps in outdoor projects.
 
+## Mistakes to Catch at the Lumber Store
+
+Some problems are easier to avoid before you pay than to fix later:
+
+- **Trusting the name on the label.** A 2x4 is really 1-1/2" x 3-1/2", and a 1x6 is 3/4" x 5-1/2". Plans that mix up nominal and actual sizes lead to parts that don't fit.
+- **Grabbing the top board.** Sight along each one from the end. Leave boards that twist, and be careful with large knots near the ends, where your screws will go.
+- **Buying the exact amount.** Saw cuts remove wood too, and one bad cut can stop a project. An extra board is cheaper than another trip.
+- **Building the same day.** Lumber from a cold yard can move as it dries indoors. Let it rest in your workspace for a few days if you can.
+
+## How to Rescue a Project That Went Wrong
+
+Most beginner errors can be repaired. Before you start again from scratch, look for a simple fix:
+
+| Problem | What to try |
+|---|---|
+| Board cut too short | Use it for a smaller part, or shorten the matching parts to keep things even |
+| Small gap in a joint | Fill it with glue and sanding dust from the same wood, or a thin sliver of wood |
+| Dried glue showing under stain | Scrape and sand the spot back to bare wood, then stain again |
+| Blotchy stain | Sand it back and use conditioner or a gel stain, or switch to paint |
+| Frame out of square | While the glue is wet, push the longer diagonal in with a clamp |
+| Table or stool rocks | Mark the long leg on a flat surface and trim a little at a time |
+
+Structural parts are the exception. If a joint that holds weight has cracked or failed, replace the part instead of hiding the damage.
+
+## Choosing a First Project That's Too Big
+
+A dining table or a bed looks like one project, but it's dozens of cuts that all have to agree with each other. Small errors add up, and large panels are harder to flatten, glue, and finish. Start with something you can complete in a weekend, with fewer than about ten parts and mostly straight cuts. Our list of [easy woodworking projects for beginners](../easy-woodworking-projects-for-beginners/) is a good place to pick one.
+
+Finishing a small project teaches you the whole process, from cut list to final coat. A half-built big one mostly teaches you how to store lumber.
+
+## An Order of Work That Prevents Most Errors
+
+1. Read the whole plan and check that the parts add up to the finished size.
+2. Write a cut list, then cut the longest pieces first.
+3. Cut all matching parts with the same stop or setup.
+4. Dry fit, check the diagonals, and label each joint.
+5. Sand the faces you won't be able to reach later.
+6. Glue, clamp, and wipe away the squeeze-out.
+7. Test the finish on scrap before it touches the project.
+
+## Keep a Mistake Log
+
+After each build, write down one thing that went wrong and what you'd do differently. Add the glue, grit, finish, and screw sizes you used. After three or four projects you'll see a pattern, such as always rushing the glue-up, and you'll know exactly what to work on. If the trouble keeps coming from unclear plans, our [TedsWoodworking alternatives](../tedswoodworking-alternatives/) guide compares free and paid places to find better ones.
+
 ## Learning From These Mistakes Faster
 
 Every one of these mistakes is common, fixable, and part of a normal learning curve. A structured woodworking plans library — with tested measurements, joinery, and finishing notes built into each project — helps you skip a lot of this trial and error. Our [TedsWoodworking review](../tedswoodworking-review/) explains what to check in any plan before you cut.
