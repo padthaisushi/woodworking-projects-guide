@@ -14,7 +14,7 @@ const score = overallScore(r);
 ---
 <section class="review-scores">
   <h2 id="our-score">Our Score: {score.toFixed(1)}/10</h2>
-  <table>
+  <table class="scores-table">
     <thead>
       <tr><th>Criterion</th><th>Score</th><th>Why</th></tr>
     </thead>
@@ -88,5 +88,39 @@ const score = overallScore(r);
   }
   .pros-cons td {
     width: 50%;
+  }
+  /* ミッション13: スマホでは理由の列が細長くなるので、「項目名＋点数」の下に理由を全幅で置く */
+  @media (max-width: 640px) {
+    .scores-table,
+    .scores-table tbody {
+      display: block;
+    }
+    .scores-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .scores-table tbody tr {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.2rem 1rem;
+      border: 1px solid var(--color-border);
+      padding: 0.6rem 0.8rem;
+    }
+    .scores-table tbody tr + tr {
+      border-top: 0;
+    }
+    .scores-table td {
+      border: 0;
+      padding: 0;
+    }
+    .scores-table td:first-child {
+      font-weight: 700;
+    }
+    .scores-table td:last-child {
+      grid-column: 1 / -1;
+    }
   }
 </style>

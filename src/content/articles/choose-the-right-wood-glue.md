@@ -61,6 +61,21 @@ Winter is when a lot of glue joints quietly fail. Every glue has a minimum tempe
 
 **Safety:** if you use a space heater, keep it well away from sawdust, rags, and finishing products, and never run a fuel-burning heater in a closed garage without proper ventilation — see our [woodworking safety guide](../woodworking-safety-tips-for-beginners/). Solvent-based finishes and some glues also give off fumes, so don't seal yourself into an unventilated room to keep warm. Finishing in winter has its own temperature rules; see [finishing in a cold garage](../how-to-finish-wood/#finishing-in-a-cold-garage-or-shop).
 
+## Getting Clamp Pressure Right
+
+Clamps don't need to be as tight as you can make them. They only have to close the joint and hold it still.
+
+- **Look for small, even beads of glue** along the whole joint. No squeeze-out at all can mean too little glue or a gap. A flood means you used more than you needed.
+- **Spread the pressure.** Use scrap cauls under the clamp jaws, and alternate clamps above and below wide panels so they stay flat.
+- **Check for square right after tightening.** Measure both diagonals of a box or frame. If they differ, shift the clamps slightly while the glue is still wet.
+- **Don't force a bad fit.** If it takes heavy pressure to close a joint, trim the parts instead. The stress stays in the joint after the clamps come off.
+
+## What to Do When a Glue Joint Fails
+
+Look at the broken surfaces before you reach for more glue. Torn wood fibers on both sides mean the glue held and the wood gave way, so the joint may need a stronger design. A smooth, shiny film of glue points to a poor bond, often from a late glue-up, too little pressure, or dirty wood.
+
+New PVA glue doesn't stick well to old, dried PVA, so scrape or sand back to bare wood first. Then do a dry run, apply fresh glue, and clamp again. If cleaning leaves gaps, epoxy is the better choice. For chairs, ladders, or anything else that holds a person, replace a doubtful part instead of hoping the repair lasts.
+
 ## Common Mistakes
 
 - Using standard PVA glue on an outdoor project, leading to joint failure after rain exposure.

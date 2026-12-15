@@ -62,6 +62,25 @@ Winter is when many people finally have time to build, but most finishes do not 
 
 **Safety:** Fumes from many finishes are flammable. Never apply oil-based or solvent finishes near an open flame, a pilot light, or a fuel-burning (kerosene or propane) heater. Keep any electric heater well away from the finish, sawdust, and rags, and keep the space ventilated even when it is cold. Lay oily rags flat outdoors to dry or keep them in a sealed metal can of water. See our [woodworking safety guide](../woodworking-safety-tips-for-beginners/) for more, and our [wood glue guide](../choose-the-right-wood-glue/) for gluing in a cold shop.
 
+## Brush, Rag, or Spray?
+
+How you apply a finish affects the result as much as which finish you choose.
+
+- **Brush.** Good for paint and brush-on polyurethane on flat surfaces. Use a brush suited to the product, follow the grain, and avoid going back over an area that has started to dry.
+- **Rag or wipe-on.** The most forgiving choice for beginners. Coats are thin, so drips are rare, but you'll need more of them to build the same protection.
+- **Spray can.** Handy for small items and shapes with lots of corners. Use several light passes outdoors or with strong ventilation, and protect everything nearby from overspray.
+
+Whichever you pick, remove all the sanding dust first, and finish the least visible side before the side people will see.
+
+## How to Fix Common Finish Problems
+
+- **Drips and runs:** let them harden fully, sand them flat, and recoat. Wiping a half-dry drip usually makes a bigger mark.
+- **Dust bumps:** sand lightly once the coat is dry, wipe the surface clean, and apply another thin coat.
+- **Brush marks:** sand smooth, then use a thinner coat and fewer strokes.
+- **Pale spots under stain:** this is often leftover glue. Sand the spot back to bare wood and stain it again.
+
+If you want projects that spell out materials before you start, our guide to [TedsWoodworking alternatives](../tedswoodworking-alternatives/) compares free and paid plan sources.
+
 ## Common Mistakes
 
 - Skipping a pre-stain conditioner on blotch-prone woods like pine, leading to uneven color.
