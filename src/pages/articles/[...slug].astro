@@ -395,6 +395,12 @@ const faqSchema =
       padding: 0.4rem;
     }
   }
+  /* ミッション15: 縦積みにしない4列以上の表（情報記事）は、幅の狭いスマホで本文幅からはみ出さないよう左右の余白だけ詰める。 */
+  @media (max-width: 400px) {
+    article:not(.stack-tables) .content :global(table:has(th:nth-child(4)) :is(th, td)) {
+      padding-inline: 0.3rem;
+    }
+  }
   .related {
     margin-top: 2.5rem;
     padding-top: 1.5rem;
