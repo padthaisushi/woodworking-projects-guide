@@ -85,19 +85,21 @@ const toc = reviewKey
 
 // ミッション13: レビュー・比較記事の4列以上の表は、スマホでは1行=1カードの縦積みにする（下の <style> 参照）。
 // カード内に出す列名は、表の見出し行からビルド時に CSS を作る。表の HTML と記事データは変えない。
+// ミッション14: それ以外の記事でも、スマホの幅に収まらない6列以上の表があれば縦積みにする（4〜5列の情報記事は表のまま）。
 let stackLabelCss = "";
-if (offerBox) {
-  const wide = [...(bodyHtml ?? renderedHtml).matchAll(/<thead>([\s\S]*?)<\/thead>/g)]
-    .map((m) => [...m[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((t) => t[1].trim()))
-    .filter((cols) => cols.length >= 4);
+const wide = [...(bodyHtml ?? renderedHtml).matchAll(/<thead>([\s\S]*?)<\/thead>/g)]
+  .map((m) => [...m[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((t) => t[1].trim()))
+  .filter((cols) => cols.length >= 4);
+const stackTables = wide.length > 0 && (!!offerBox || wide.some((cols) => cols.length >= 6));
+if (stackTables) {
   if (new Set(wide.map((cols) => cols.join("|"))).size > 1) {
     throw new Error(`${article.id}: 4+ column tables with different headers need separate mobile labels`);
   }
-  const rules = (wide[0] ?? []).slice(1).map((label, i) => {
+  const rules = wide[0].slice(1).map((label, i) => {
     if (/[<&"\\]/.test(label)) throw new Error(`${article.id}: table header "${label}" can't be used as a CSS label`);
-    return `.has-offer-box .content table:has(th:nth-child(4)) td:nth-child(${i + 2})::before{content:"${label}: "}`;
+    return `.stack-tables .content table:has(th:nth-child(4)) td:nth-child(${i + 2})::before{content:"${label}: "}`;
   });
-  if (rules.length) stackLabelCss = `@media (max-width: 640px){${rules.join("")}}`;
+  stackLabelCss = `@media (max-width: 640px){${rules.join("")}}`;
 }
 
 const canonicalURL = new URL(`${base}articles/${article.id}/`, Astro.site);
@@ -152,7 +154,7 @@ const faqSchema =
       <span aria-current="page">{article.data.title}</span>
     </nav>
     {stackLabelCss && <style is:inline set:html={stackLabelCss} />}
-    <article class:list={[{ "has-offer-box": offerBox }]}>
+    <article class:list={[{ "has-offer-box": offerBox, "stack-tables": stackTables }]}>
       <a href={categoryURL} class={`badge badge--${catSlug}`}>{article.data.category}</a>
       <h1>{article.data.title}</h1>
       <p class="meta">
@@ -354,35 +356,35 @@ const faqSchema =
   /* ミッション13: スマホでは4列以上の比較表を縦積みカードにする（列名は stackLabelCss が ::before で出す）。
      2商品の横並び表（3列）は並べて見るための表なので残し、本文幅に収まるよう余白だけ詰める。 */
   @media (max-width: 640px) {
-    .has-offer-box .content :global(table:has(th:nth-child(4))),
-    .has-offer-box .content :global(table:has(th:nth-child(4)) tbody),
-    .has-offer-box .content :global(table:has(th:nth-child(4)) tr),
-    .has-offer-box .content :global(table:has(th:nth-child(4)) td) {
+    .stack-tables .content :global(table:has(th:nth-child(4))),
+    .stack-tables .content :global(table:has(th:nth-child(4)) tbody),
+    .stack-tables .content :global(table:has(th:nth-child(4)) tr),
+    .stack-tables .content :global(table:has(th:nth-child(4)) td) {
       display: block;
     }
-    .has-offer-box .content :global(table:has(th:nth-child(4)) thead) {
+    .stack-tables .content :global(table:has(th:nth-child(4)) thead) {
       position: absolute;
       width: 1px;
       height: 1px;
       overflow: hidden;
       clip-path: inset(50%);
     }
-    .has-offer-box .content :global(table:has(th:nth-child(4)) tbody tr) {
+    .stack-tables .content :global(table:has(th:nth-child(4)) tbody tr) {
       background: var(--color-card-bg);
       border: 1px solid var(--color-border);
       border-radius: 8px;
       padding: 0.7rem 0.9rem;
       margin: 0 0 0.7rem;
     }
-    .has-offer-box .content :global(table:has(th:nth-child(4)) td) {
+    .stack-tables .content :global(table:has(th:nth-child(4)) td) {
       border: 0;
       padding: 0.15rem 0;
     }
-    .has-offer-box .content :global(table:has(th:nth-child(4)) td:first-child) {
+    .stack-tables .content :global(table:has(th:nth-child(4)) td:first-child) {
       font-size: 1rem;
       font-weight: 700;
     }
-    .has-offer-box .content :global(table:has(th:nth-child(4)) td::before) {
+    .stack-tables .content :global(table:has(th:nth-child(4)) td::before) {
       color: var(--color-muted);
       font-weight: 600;
     }
