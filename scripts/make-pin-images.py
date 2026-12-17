@@ -83,10 +83,20 @@ SITES = {
                 "What the free 8x12 sample plan shows - and the sales page claims to doubt",
                 "Score, price & pros/cons",
             ),
+            "shed-foundation-types": (
+                "Gravel, Blocks, or Skids?",
+                "How to choose a shed foundation that stays level and dry",
+                "Compare 3 shed bases",
+            ),
             "how-to-finish-wood": (
                 "Stain, Paint, or Polyurethane?",
                 "How to choose a wood finish - plus finishing in a cold garage",
                 "Cold-weather finishing tips",
+            ),
+            "shed-roof-styles": (
+                "Gable, Lean-To, or Gambrel?",
+                "Shed roof styles compared for rain, snow, storage, and difficulty",
+                "Side-by-side comparison",
             ),
             "choose-the-right-wood-glue": (
                 "Which Wood Glue to Use?",

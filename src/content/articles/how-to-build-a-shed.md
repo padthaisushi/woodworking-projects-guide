@@ -41,7 +41,7 @@ The foundation's job is to keep the shed level and keep its wood off wet ground.
 - **Piers.** Concrete piers below the frost line. Often used on slopes or where frost heave is a concern.
 - **Concrete slab.** The most permanent option, often used for larger sheds and workshops.
 
-Whatever the base, **level is everything**. A base that's out of level makes every later step harder: walls won't sit plumb and doors won't hang straight. Take your time here. Check with a long level and a string line, and shim or adjust until it's right.
+Whatever the base, **level is everything**. A base that's out of level makes every later step harder: walls won't sit plumb and doors won't hang straight. Take your time here. Check with a long level and a string line, and shim or adjust until it's right. Our [shed foundation guide](../shed-foundation-types/) compares gravel, blocks and skids and shows the order of the work.
 
 ## Stage 2: The Floor Frame
 
@@ -75,7 +75,7 @@ Roof framing is the most technical part of a shed, and where a good plan pays fo
 - **Ridge and ties.** Gable roofs usually have a ridge board at the peak. Rafter ties or ceiling joists keep the walls from spreading under the roof's weight.
 - **Sheathing and roofing.** Cover the rafters with plywood or OSB sheathing, add drip edge and underlayment, then install shingles or metal roofing from the bottom edge up.
 
-Roof style changes the difficulty. A **shed (single-slope) roof** is the simplest. A **gable roof** is the classic choice and a good first roof. **Gambrel** (barn-style) and **hip** roofs give more headroom or a different look, but they involve more angles and cuts. If you're new, start with a simple gable or single-slope design. Cutting the angled ends on a small [birdhouse roof](../build-a-birdhouse-from-scratch/) is good practice for the same kind of layout.
+Roof style changes the difficulty. A **shed (single-slope) roof** is the simplest. A **gable roof** is the classic choice and a good first roof. **Gambrel** (barn-style) and **hip** roofs give more headroom or a different look, but they involve more angles and cuts. If you're new, start with a simple gable or single-slope design. Cutting the angled ends on a small [birdhouse roof](../build-a-birdhouse-from-scratch/) is good practice for the same kind of layout. For rain, snow and storage trade-offs, see our [shed roof styles comparison](../shed-roof-styles/).
 
 **Ladder and roof safety:** Set ladders on firm, level ground, at the angle the ladder's label shows, and extend them above the roof edge if you're stepping off. Don't work on the roof in wind, rain, or frost. Wear shoes with grip, and have someone nearby. If working at height makes you uneasy, a single-slope roof on a low shed keeps more of the work within reach.
 
