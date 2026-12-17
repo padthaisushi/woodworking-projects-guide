@@ -5,6 +5,7 @@ publishDate: 2026-12-17
 keywords: ["how to make a wooden key holder", "DIY key rack for wall", "key holder from scrap wood", "how to hang a key holder on drywall", "easy wooden gift to make"]
 offerKey: "primary"
 category: "Beginner Projects"
+image: "images/og/wall-key-holder-from-scrap-wood.png"
 faqs:
   - question: "How far apart should hooks be on a key holder?"
     answer: "About 2 to 3 inches between hooks works for most key rings, so a bulky car fob on one hook does not crowd the next. On an 18-inch board, five hooks spaced 3 inches apart leave a comfortable margin at each end. If you hang lanyards or dog leashes too, give those hooks a little more room."

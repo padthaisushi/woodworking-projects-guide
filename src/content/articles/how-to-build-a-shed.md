@@ -21,7 +21,7 @@ faqs:
 
 A shed is one of the biggest projects most home woodworkers take on. It's also more approachable than it looks, because it's built from a few repeating steps: a level base, a square floor, framed walls, a roof, and weatherproof skin. This guide walks through each stage, so you know what you're getting into before you choose a plan or buy lumber.
 
-This is an overview, not a complete plan. Sizes, spacing, and fasteners depend on your design and your local rules, so always build from a full plan with drawings and a materials list. We explain what a good one includes at the end.
+This is an overview, not a complete plan. Sizes, spacing, and fasteners depend on your design and your local rules, so always build from a full plan with drawings and a materials list. We explain what a good one includes at the end. Not sure you want to cut every part yourself? Compare a [shed kit with building from plans](../shed-kit-vs-building-from-plans/) first.
 
 ## Before You Start: Permits, Location, and Size
 
@@ -30,7 +30,7 @@ Do the paperwork before the woodwork.
 - **Check local rules.** Many areas exempt small sheds from permits, but limits on floor area, height, distance from property lines, and electrical work vary widely. Homeowner associations may have their own rules. Your local building department can tell you what applies.
 - **Call before you dig.** If you'll dig for gravel, blocks, or piers, contact your local utility-locating service first.
 - **Pick the spot.** Choose ground that drains well, with room to walk around the shed and swing the doors. Avoid low spots where water collects, and leave space from fences and trees.
-- **Choose the size carefully.** Sheds fill up quickly. Lay out the footprint with stakes and string, and picture the mower, bikes, or workbench inside before you commit.
+- **Choose the size carefully.** Sheds fill up quickly. Lay out the footprint with stakes and string, and picture the mower, bikes, or workbench inside before you commit. Our guide to [what size shed you need](../what-size-shed-do-i-need/) walks through it step by step.
 
 ## Stage 1: The Foundation
 

@@ -98,6 +98,21 @@ SITES = {
                 "Shed roof styles compared for rain, snow, storage, and difficulty",
                 "Side-by-side comparison",
             ),
+            "what-size-shed-do-i-need": (
+                "What Size Shed Do You Need?",
+                "Measure your stuff, test the footprint, then choose",
+                "5 steps before you build",
+            ),
+            "shed-kit-vs-building-from-plans": (
+                "Shed Kit or Build From Plans?",
+                "Compare cost, time, tools and how much you can change",
+                "Which route fits you?",
+            ),
+            "wall-key-holder-from-scrap-wood": (
+                "DIY Wall Key Holder",
+                "One scrap 1x4, five hooks, and how to hang it securely",
+                "Hand tools, one afternoon",
+            ),
             "choose-the-right-wood-glue": (
                 "Which Wood Glue to Use?",
                 "PVA vs polyurethane vs epoxy - and why glue fails in a cold garage",
