@@ -113,6 +113,16 @@ SITES = {
                 "One scrap 1x4, five hooks, and how to hang it securely",
                 "Hand tools, one afternoon",
             ),
+            "how-to-build-a-shed": (
+                "How to Build Your First Shed",
+                "Permits, foundation, floor, walls and roof, in the order you build",
+                "Beginner step-by-step",
+            ),
+            "tedswoodworking-vs-my-shed-plans": (
+                "TedsWoodworking or My Shed Plans?",
+                "Range, price, shed plans and refund terms compared",
+                "Which plan library fits you?",
+            ),
             "choose-the-right-wood-glue": (
                 "Which Wood Glue to Use?",
                 "PVA vs polyurethane vs epoxy - and why glue fails in a cold garage",
