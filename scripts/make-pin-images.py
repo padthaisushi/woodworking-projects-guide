@@ -123,6 +123,11 @@ SITES = {
                 "Range, price, shed plans and refund terms compared",
                 "Which plan library fits you?",
             ),
+            "my-shed-plans-alternatives": (
+                "My Shed Plans vs Free Plans and Kits",
+                "Plus single plans, a general library and hiring a builder",
+                "Which shed route fits you?",
+            ),
             "choose-the-right-wood-glue": (
                 "Which Wood Glue to Use?",
                 "PVA vs polyurethane vs epoxy - and why glue fails in a cold garage",

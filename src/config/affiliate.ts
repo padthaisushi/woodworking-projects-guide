@@ -108,7 +108,7 @@ export const affiliateOffers: Record<string, AffiliateOffer> = {
       price: "$37 one-time payment",
       priceShort: "$37 one-time",
       guarantee: "60-day money-back, via ClickBank",
-      priceChecked: "2026-12-14",
+      priceChecked: "2026-12-19",
       checkedWhere: "the official checkout page",
       priceNote: "Optional add-ons ($7.95–$14.95) are offered at checkout; you don't need them.",
       unusedNote: "Research-based review: we read the free sample plan but haven't bought the full library.",

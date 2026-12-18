@@ -74,7 +74,7 @@ export const reviews: Record<string, ReviewData> = {
   },
   shedplans: {
     product: "My Shed Plans (RyanShedPlans)",
-    priceChecked: "2026-12-14",
+    priceChecked: "2026-12-19",
     price: "$37 one-time on the checkout page (the sales page shows a $97 \"retail\" price and says it may rise to $297); optional add-ons from $7.95 to $14.95",
     guarantee: "60-day money-back guarantee, processed by ClickBank",
     bestFor: "Someone set on building a shed or small outbuilding who can read framing drawings and will check a plan's numbers before buying lumber",

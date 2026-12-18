@@ -106,7 +106,7 @@ Our [My Shed Plans review](../my-shed-plans-review/) covers the sample plan and 
 
 ## Or Choose Neither
 
-- **You only need one standard shed.** A free 8x10 or 8x12 plan, including the My Shed Plans sample itself, may be all you need.
+- **You only need one standard shed.** A free 8x10 or 8x12 plan, including the My Shed Plans sample itself, may be all you need. Our [My Shed Plans alternatives](../my-shed-plans-alternatives/) guide compares free plans, single plans, kits and hiring a builder.
 - **You want one heirloom piece of furniture.** A single plan from a designer is often better than any large library.
 - **You haven't finished a project yet.** Start with our free guides, such as a [basic wooden box](../build-basic-wooden-box/) or a [picket planter](../cedar-fence-picket-planter-box/). Our [TedsWoodworking alternatives](../tedswoodworking-alternatives/) guide lists other free and paid plan sources.
 

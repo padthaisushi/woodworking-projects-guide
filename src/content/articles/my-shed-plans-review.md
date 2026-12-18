@@ -116,7 +116,7 @@ None of these issues would stop a careful builder. They're exactly why you shoul
 | Free shed plans (lumber retailers, DIY sites) | Free | Usually a few standard sheds | One common size, such as 8x10 |
 | Prefab shed kits | Much higher | Pre-cut parts | Less cutting, less design choice |
 
-If you're torn between the first and last rows, our guide to [shed kits vs building from plans](../shed-kit-vs-building-from-plans/) compares the two routes. Between the two libraries, the real choice is focus or breadth. Our [TedsWoodworking vs My Shed Plans](../tedswoodworking-vs-my-shed-plans/) comparison goes through it in detail. If you're thinking about a general library instead, see our [TedsWoodworking review](../tedswoodworking-review/).
+If you're torn between the first and last rows, our guide to [shed kits vs building from plans](../shed-kit-vs-building-from-plans/) compares the two routes. Between the two libraries, the real choice is focus or breadth. Our [TedsWoodworking vs My Shed Plans](../tedswoodworking-vs-my-shed-plans/) comparison goes through it in detail. If you're thinking about a general library instead, see our [TedsWoodworking review](../tedswoodworking-review/). For the wider set of options, from free plans to kits and hiring a builder, our [My Shed Plans alternatives](../my-shed-plans-alternatives/) guide compares them side by side.
 
 ## How to Check a Shed Plan Before You Buy Lumber
 
